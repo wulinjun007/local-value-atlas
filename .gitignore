@@ -1,0 +1,6 @@
+.DS_Store
+qa/screenshots/
+qa/downloads/
+research/originals/
+research/readme-licence-snapshots.json
+*.log

@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">门店、企业与个人的本地价值网络</title>
+  <desc id="desc">原创等距微缩场景：社区门店、小型工厂和个人工作室，通过浅色虚线连接。插画用于示意，不代表真实商户或经营结果。</desc>
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e8ebed"/></linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#f0f2f4"/><stop offset="1" stop-color="#dbe1e7"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dcecf4"/><stop offset="1" stop-color="#8baec6"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e9effa"/><stop offset=".5" stop-color="#cfdef3"/><stop offset="1" stop-color="#adc5e9"/></linearGradient>
+    <linearGradient id="sage" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#becfc6"/><stop offset="1" stop-color="#7e9c8c"/></linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eeebf8"/><stop offset="1" stop-color="#b9afd4"/></linearGradient>
+    <filter id="shadow" x="-35%" y="-100%" width="180%" height="300%"><feGaussianBlur stdDeviation="11"/></filter>
+    <filter id="smallshadow" x="-40%" y="-50%" width="190%" height="210%"><feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#9aa5b0" flood-opacity=".17"/></filter>
+  </defs>
+
+  <g fill="none" stroke="#b9c8d7" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 8" opacity=".8">
+    <path d="M374 261C421 243 421 198 475 217"/>
+    <path d="M732 244C789 267 790 300 843 280"/>
+    <path d="M317 333C477 417 690 423 877 337" opacity=".45"/>
+  </g>
+  <g fill="#f5f5f7" stroke="#b6c6d6" stroke-width="1.5">
+    <circle cx="423" cy="231" r="5"/>
+    <circle cx="785" cy="273" r="5"/>
+    <circle cx="595" cy="394" r="4"/>
+  </g>
+
+  <!-- Community shop. Each scene sits on a softly extruded porcelain plinth. -->
+  <ellipse cx="245" cy="331" rx="145" ry="27" fill="#a5b0ba" opacity=".18" filter="url(#shadow)"/>
+  <path d="M66 286 251 221 427 283 242 350Z" fill="#dfe4e9"/>
+  <path d="M66 279 251 214 427 276 242 343Z" fill="url(#tile)"/>
+  <path d="M66 279v7l176 64v-7ZM242 343v7l185-67v-7Z" fill="#dce2e7"/>
+  <g filter="url(#smallshadow)">
+    <path d="M140 176 268 221v84l-128-45Z" fill="#eef1f4"/>
+    <path d="M268 221 363 187v84l-95 34Z" fill="#dfe6eb"/>
+    <path d="M140 176 235 142l128 45-95 34Z" fill="#fff"/>
+    <path d="M132 169 235 132l136 48-103 37Z" fill="url(#silver)"/>
+    <path d="M132 169v8l136 48v-8ZM268 217v8l103-37v-8Z" fill="#ced8e2"/>
+    <path d="m156 226 54 19v43l-54-19Z" fill="url(#glass)" stroke="#fff" stroke-width="3"/>
+    <path d="m220 249 31 11v43l-31-11Z" fill="#b6cbd8" stroke="#fff" stroke-width="3"/>
+    <path d="m161 233 19 7v29l-19-7Z" fill="#fff" opacity=".3"/>
+    <path d="m184 242 20 7v29l-20-7Z" fill="#f1f7fa" opacity=".16"/>
+    <path d="m243 276 2 .7v8l-2-.7Z" fill="#718b9e"/>
+    <path d="m287 236 52-19v35l-52 19Z" fill="#c3d5e1" stroke="#f9fbfc" stroke-width="3"/>
+    <path d="m313 226 0 35" stroke="#eef4f8" stroke-width="2"/>
+    <path d="m152 192 100 35v10l-100-35Z" fill="#f8fafb"/>
+    <path d="m176 202 51 18v3l-51-18Z" fill="#8298ab" opacity=".6"/>
+    <path d="m140 209 128 45-19 12-128-45Z" fill="#d4e2ed"/>
+    <path d="m140 209 16 5.6-19 12-16-5.6Zm32 11.2 16 5.6-19 12-16-5.6Zm32 11.2 16 5.6-19 12-16-5.6Zm32 11.2 16 5.6-19 12-16-5.6Z" fill="#91b2cb"/>
+    <path d="M121 221v8q8 7 16 5.6V226.6m0 0v8q8 7 16 5.6v-7.6m0 0v7.6q8 7 16 5.6v-7.6m0 0v7.6q8 7 16 5.6v-7.6m0 0v7.6q8 7 16 5.6v-7.6m0 0v7.6q8 7 16 5.6v-7.6m0 0v7.6q8 7 16 5.6v-7.6m0 0v7.6q8 7 16 5.6V266" fill="#a9c3d6" stroke="none"/>
+  </g>
+  <g transform="translate(103 269)">
+    <ellipse cy="24" rx="17" ry="6" fill="#bdc8c5" opacity=".32"/>
+    <path d="M-11 0h22l-3 22q-8 5-16 0Z" fill="#d3dcd7"/>
+    <ellipse rx="11" ry="4" fill="#e4ebe7"/>
+    <path d="M0 1v-32" stroke="#7f9989" stroke-width="2"/>
+    <ellipse cx="-6" cy="-22" rx="8" ry="15" transform="rotate(-28 -6 -22)" fill="url(#sage)"/>
+    <ellipse cx="7" cy="-31" rx="8" ry="15" transform="rotate(25 7 -31)" fill="#a3baac"/>
+  </g>
+  <g transform="translate(354 267)">
+    <path d="m0 0 27-10 9 4-27 10Z" fill="#c5d3c8"/>
+    <path d="m0 0 9 4v12l-9-4Zm9 4 27-10v12L9 16Z" fill="#aebfaf"/>
+    <path d="M6-3v-12m9 9v-15m9 11v-11m6 9v-15" stroke="#8ca796" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- A small factory: steel roof lights, loading bay and actual inventory. -->
+  <ellipse cx="612" cy="326" rx="152" ry="27" fill="#a5b0ba" opacity=".18" filter="url(#shadow)"/>
+  <path d="m436 282 172-61 178 63-172 62Z" fill="#dce3e6"/>
+  <path d="m436 275 172-61 178 63-172 62Z" fill="url(#tile)"/>
+  <path d="M436 275v7l178 64v-7Zm178 64v7l172-62v-7Z" fill="#d9e1e5"/>
+  <g filter="url(#smallshadow)">
+    <path d="m487 188 142 50v70l-142-50Z" fill="#edf1f2"/>
+    <path d="m629 238 112-40v70l-112 40Z" fill="#dce4e5"/>
+    <path d="m487 188 112-40 142 50-112 40Z" fill="#fbfcfc"/>
+    <path d="m480 182 119-43 149 53-119 43Z" fill="url(#silver)"/>
+    <path d="m480 182 149 53v7l-149-53Zm149 53 119-43v7l-119 43Z" fill="#c7d3d7"/>
+    <path d="m510 177 79-28 20 7-79 28Z" fill="#cadbdc" stroke="#f9fcfc" stroke-width="2"/>
+    <path d="m548 190 79-28 20 7-79 28Z" fill="#bcd2d3" stroke="#f9fcfc" stroke-width="2"/>
+    <path d="m586 203 79-28 20 7-79 28Z" fill="#b2cbce" stroke="#f9fcfc" stroke-width="2"/>
+    <path d="m511 212 30 11v20l-30-11Zm43 15 30 11v20l-30-11Z" fill="#afc5cf" stroke="#fff" stroke-width="2.5"/>
+    <path d="m518 215 0 19m50 7v15" stroke="#dfeaf0" stroke-width="1.5"/>
+    <path d="m653 244 62-22v55l-62 22Z" fill="#b4c3ca" stroke="#eef4f6" stroke-width="3"/>
+    <path d="m657 252 53-19m-53 27 53-19m-53 27 53-19m-53 27 53-19m-53 27 53-19" stroke="#d5e0e5" stroke-width="2"/>
+    <path d="m499 254 119 42v4l-119-42Z" fill="#d0dcdf"/>
+    <path d="m583 140 0-39 22-8 11 4v39l-11 4Z" fill="#d4dde1"/>
+    <path d="m583 101 22 8v31l-22-8Z" fill="#e9eef0"/>
+    <path d="m583 101 22-8 11 4-22 8Z" fill="#f8fafb"/>
+    <path d="m605 109 11-4v31l-11 4Z" fill="#b9c9d1"/>
+  </g>
+  <g stroke="#e2e8e3" stroke-width="1">
+    <path d="m706 297 25-9 23 8-25 9Z" fill="#d3ddcc"/>
+    <path d="m706 297 23 8v23l-23-8Z" fill="#b9c9b3"/>
+    <path d="m729 305 25-9v23l-25 9Z" fill="#a9bca5"/>
+    <path d="m710 275 25-9 23 8-25 9Z" fill="#e1e7dc"/>
+    <path d="m710 275 23 8v22l-23-8Z" fill="#c7d5bf"/>
+    <path d="m733 283 25-9v22l-25 9Z" fill="#b4c5ae"/>
+    <path d="m722 271 6 2-25 9-6-2" fill="#f5f6ec" stroke="none" transform="translate(10 0)"/>
+  </g>
+
+  <!-- Individual studio: a sculptural desk and an open notebook computer. -->
+  <ellipse cx="981" cy="326" rx="153" ry="27" fill="#a5b0ba" opacity=".18" filter="url(#shadow)"/>
+  <path d="m809 290 166-59 175 62-165 60Z" fill="#e0e0e9"/>
+  <path d="m809 283 166-59 175 62-165 60Z" fill="url(#tile)"/>
+  <path d="M809 283v7l176 63v-7Zm176 63v7l165-60v-7Z" fill="#dcdee7"/>
+  <g filter="url(#smallshadow)">
+    <path d="m873 225 0 67 8 3v-67Zm150 8 0 74 8-3v-74Zm-14 44v57l8 3v-63Z" fill="#c5ccd6"/>
+    <path d="m858 213 110-39 128 45-110 40Z" fill="#fdfdfe"/>
+    <path d="m858 213 128 46v9l-128-46Z" fill="#dce1e9"/>
+    <path d="m986 259 110-40v9l-110 40Z" fill="#cbd3df"/>
+    <path d="m907 204 71-25 67 24-71 26Z" fill="#d9e0e9"/>
+    <path d="m907 204 67 25v4l-67-25Zm67 25 71-26v4l-71 26Z" fill="#bdc8d6"/>
+    <path d="m921 204 50-18 45 16-50 18Z" fill="#b4bfcd"/>
+    <g stroke="#dbe4ed" stroke-width="1.3" opacity=".8"><path d="m927 201 45 16m-35-20 45 16m-35-20 45 16m-35-20 45 16m-43-10 41-14m-51 10 41-14m-52 10 41-14"/></g>
+    <path d="m940 218 20-7 17 6-20 7Z" fill="#e7edf3"/>
+    <path d="m978 179-3-86 76 27-6 83Z" fill="#aab7c8"/>
+    <path d="m973 178-3-86 76 27-5 83Z" fill="#eef2f6"/>
+    <path d="m978 172-2-72 64 23-4 71Z" fill="url(#screen)"/>
+    <path d="m983 109 51 18v9l-51-18Z" fill="#fff" opacity=".62"/>
+    <path d="m983 124 16 6v35l-16-6Z" fill="#f7f9ff" opacity=".72"/>
+    <path d="m1004 132 26 9v4l-26-9Zm0 9 21 7v3l-21-7Zm0 15 24 8v13l-24-8Z" fill="#fff" opacity=".58"/>
+    <path d="m1008 160 15 5v5l-15-5Z" fill="#8fadd5" opacity=".72"/>
+    <path d="m871 214 22-8 18 7-22 8Z" fill="#e5e0f2"/>
+    <path d="m871 214 18 7v4l-18-7Zm18 7 22-8v4l-22 8Z" fill="#c6bddb"/>
+    <path d="m877 213 13 5m-9-7 14 5" stroke="#f9f7ff" stroke-width="1.3"/>
+    <ellipse cx="1065" cy="220" rx="11" ry="5" fill="#d6cfe7"/>
+    <path d="M1054 206v14q11 9 22 0v-14" fill="url(#purple)"/>
+    <ellipse cx="1065" cy="206" rx="11" ry="4" fill="#f3f0fa"/>
+    <path d="M1076 209q12-1 10 9-2 5-10 2" fill="none" stroke="#c9c0df" stroke-width="3"/>
+  </g>
+  <g transform="translate(1110 288)">
+    <ellipse cy="18" rx="15" ry="5" fill="#bbc8c2" opacity=".2"/>
+    <path d="M-10-4h20L7 16q-7 4-14 0Z" fill="#d3ddd7"/>
+    <ellipse cy="-4" rx="10" ry="3.5" fill="#e7eee9"/>
+    <path d="M0-5v-38" stroke="#8ba593" stroke-width="2"/>
+    <ellipse cx="-6" cy="-23" rx="7" ry="15" transform="rotate(-27 -6 -23)" fill="#9cb5a4"/>
+    <ellipse cx="7" cy="-35" rx="8" ry="16" transform="rotate(26 7 -35)" fill="url(#sage)"/>
+  </g>
+</svg>

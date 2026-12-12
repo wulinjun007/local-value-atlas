@@ -1,0 +1,188 @@
+[
+  {
+    "id": "govuk-context",
+    "title": "到真实工作现场，观察一笔业务",
+    "organization": "GOV.UK Service Manual",
+    "region": "英国",
+    "type": "method",
+    "date": "2017-09-01",
+    "accessed": "2026-12-13",
+    "url": "https://www.gov.uk/service-manual/user-research/contextual-research-and-observation",
+    "summary": "在参与者熟悉的环境中，观察其用自己的数据、文件和设备完成任务，识别实际障碍。",
+    "transfer": "跟随一次咨询、报价或交付；将口述问题与现场行为、原始记录相互核对。",
+    "limitation": "这是研究方法指南，不是增收效果研究；观察样本不能直接代表整座城市。",
+    "audience": [
+      "local",
+      "business",
+      "individual"
+    ],
+    "tag": "现场研究"
+  },
+  {
+    "id": "nsf-icorps",
+    "title": "先验证客户，再扩大投入",
+    "organization": "U.S. National Science Foundation · I-Corps",
+    "region": "美国",
+    "type": "method",
+    "date": "页面未标发布日期",
+    "accessed": "2026-12-13",
+    "url": "https://www.nsf.gov/funding/information/faq-i-corpstm-team-solicitation",
+    "summary": "客户发现围绕市场问题、利益相关者和价值假设展开，并要求形成继续或停止的判断。",
+    "transfer": "写出付款人、问题、替代方案和价值假设；同时记录拒绝购买者与反证。",
+    "limitation": "原项目面向科研技术商业化；其访谈数量与课程不能直接套作本地小生意的充分验证标准。",
+    "audience": [
+      "local",
+      "business",
+      "individual"
+    ],
+    "tag": "客户发现"
+  },
+  {
+    "id": "worldbank-impact",
+    "title": "增长之后，还要回答为什么",
+    "organization": "World Bank & Inter-American Development Bank",
+    "region": "跨国方法",
+    "type": "method",
+    "date": "2016（第二版）",
+    "accessed": "2026-12-13",
+    "url": "https://www.worldbank.org/en/programs/sief-trust-fund/publication/impact-evaluation-in-practice",
+    "summary": "影响评估区分观察到的变化与可归因的效果，讨论反事实、随机分配、比较方法及样本设计。",
+    "transfer": "试验前定义主要结果和成本；条件允许时设置对照，不能对照则披露归因局限。",
+    "limitation": "方法需要相应数据和假设；仅有前后对比、单次成交或客户好评不能证明因果增利。",
+    "audience": [
+      "local",
+      "business",
+      "individual"
+    ],
+    "tag": "效果归因"
+  },
+  {
+    "id": "oecd-d4sme-2025",
+    "title": "数字化的收益与采用成本一起看",
+    "organization": "OECD · 2025 D4SME Survey",
+    "region": "10个OECD国家",
+    "type": "research",
+    "date": "2025-04-10",
+    "accessed": "2026-12-13",
+    "url": "https://www.oecd.org/en/publications/sme-digitalisation-for-competitiveness_197e3077-en.html",
+    "summary": "调查涉及数字成熟度、AI、金融工具和安全；2024年第四季度取得1,009份平台用户企业答卷。",
+    "transfer": "把培训时间、维护负担、人员能力和安全成本纳入方案，不只列工具功能。",
+    "limitation": "10国非随机平台用户样本，日本占506份；不代表各国全部中小企业，也不能代表中国二三线城市。",
+    "audience": [
+      "local",
+      "business",
+      "individual"
+    ],
+    "tag": "采用门槛"
+  },
+  {
+    "id": "ilo-siyb",
+    "title": "先分创业阶段，再补经营能力",
+    "organization": "International Labour Organization · SIYB",
+    "region": "国际项目",
+    "type": "method",
+    "date": "持续更新，页面未标发布日期",
+    "accessed": "2026-12-13",
+    "url": "https://www.ilo.org/start-and-improve-your-business-siyb",
+    "summary": "SIYB按想法、开业、改善和扩展分阶段；经营模块涵盖营销、成本、库存、记录、计划与人员生产率。",
+    "transfer": "将个人、初创者与已有生意的经营者分开；围绕眼前业务任务补能力和记录。",
+    "limitation": "课程框架和项目覆盖不等于个体获利；本页项目自述不能替代当地工资、收款或净收益证据。",
+    "audience": [
+      "business",
+      "individual"
+    ],
+    "tag": "技能与经营"
+  },
+  {
+    "id": "square-appointments",
+    "title": "预约、确认、提醒与完工记录",
+    "organization": "Square Support Center",
+    "region": "美国服务市场",
+    "type": "vendor",
+    "date": "持续更新，页面未标发布日期",
+    "accessed": "2026-12-13",
+    "url": "https://squareup.com/help/us/en/article/5351-manage-your-square-appointments-account-settings",
+    "summary": "官方文档展示预约接受、人员与服务时段、短信/邮件确认提醒及历史记录导出等功能。",
+    "transfer": "本地服务店可借鉴“预约—确认—履约—回查”的流程，先检查爽约和空闲产能。",
+    "limitation": "这是厂商功能说明，未证明利润提升；国内可用性、短信、支付、套餐费用及接口需另核实。",
+    "audience": [
+      "local",
+      "individual"
+    ],
+    "tag": "门店预约"
+  },
+  {
+    "id": "shopify-draft-orders",
+    "title": "把电话与聊天询单变成可核对订单",
+    "organization": "Shopify Help Center",
+    "region": "跨市场商家",
+    "type": "vendor",
+    "date": "持续更新，页面未标发布日期",
+    "accessed": "2026-12-13",
+    "url": "https://help.shopify.com/en/manual/fulfillment/managing-orders/create-orders",
+    "summary": "商家可为电话、邮件或线下销售建立草稿订单，核对商品和价格，再发送付款链接并关联正式订单。",
+    "transfer": "批发与小工厂可借鉴“询价—报价草稿—人工确认—订单与收款”的明确状态。",
+    "limitation": "功能存在不等于成交或获利；invoice不是中国税务发票，国内渠道、支付和费用须单独确认。",
+    "audience": [
+      "business",
+      "individual"
+    ],
+    "tag": "询价到订单"
+  },
+  {
+    "id": "ondc-seller-network",
+    "title": "目录上线之后，仍需要运营与履约",
+    "organization": "Open Network for Digital Commerce · ONDC",
+    "region": "印度",
+    "type": "policy",
+    "date": "持续更新，页面未标发布日期",
+    "accessed": "2026-12-13",
+    "url": "https://ondc.org/pages/seller-network-participants.html",
+    "summary": "卖方网络参与者承担商户连接、目录数字化、款项分发以及电商实践与履约支持等职责。",
+    "transfer": "商家服务可以拆成真实商品资料、上架、库存、订单和交付支持，明确各方责任。",
+    "limitation": "印度网络的规则与生态不能直接移植到中国；接入和曝光不证明订单或净利润，本条未验证商家收益。",
+    "audience": [
+      "local",
+      "business",
+      "individual"
+    ],
+    "tag": "商户数字化"
+  },
+  {
+    "id": "togo-training-rct",
+    "title": "不同训练方法，需要分别验证",
+    "organization": "World Bank Microdata Library · 研究团队原始数据",
+    "region": "多哥 · 洛美",
+    "type": "research",
+    "date": "2025-01-30（数据目录更新）",
+    "accessed": "2026-12-13",
+    "url": "https://microdata.worldbank.org/catalog/2860/study-description",
+    "summary": "1,500家申请项目的微型企业被随机分为对照、传统经营培训和主动性培训三组，后续追踪显示结果存在差异。",
+    "transfer": "保留基线、不同方案、后续追踪和成本；检查改变做法是否进一步转化为经营结果。",
+    "limitation": "样本来自洛美符合资格的非正规企业申请者；课程、人群和制度不同，不能套用收益幅度到中国或AI服务。",
+    "audience": [
+      "business",
+      "individual"
+    ],
+    "tag": "随机试验"
+  },
+  {
+    "id": "tanzania-training-counterexample",
+    "title": "学会新做法，仍可能没有增利",
+    "organization": "Bardasi / Gassier / Goldstein / Holla · World Bank Working Paper 8279",
+    "region": "坦桑尼亚城市女性经营者",
+    "type": "research",
+    "date": "2017-12",
+    "accessed": "2026-12-13",
+    "url": "https://documents1.worldbank.org/curated/en/257221513609451157/pdf/WPS8279.pdf",
+    "summary": "随机评估中，强化培训组更常采用新经营做法，但研究未检出平均营收或利润的显著改善。",
+    "transfer": "将知识、使用和经营收益分层验收；主动调查资金、需求、产能和经验等约束。",
+    "limitation": "针对特定人群与课程，存在异质性；不能据此断言所有培训无效，也不是AI效果试验。",
+    "audience": [
+      "local",
+      "business",
+      "individual"
+    ],
+    "tag": "反证与边界"
+  }
+]

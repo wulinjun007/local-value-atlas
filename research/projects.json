@@ -1,0 +1,488 @@
+{
+  "metadata": {
+    "date": "2026-12-13",
+    "timezone": "Asia/Shanghai",
+    "query": "topic:crm archived:false fork:false",
+    "sort": "stars descending",
+    "perPage": 20,
+    "totalCount": 9883,
+    "incompleteResults": false,
+    "apiUrl": "https://api.github.com/search/repositories?q=topic%3Acrm+archived%3Afalse+fork%3Afalse&sort=stars&order=desc&per_page=20",
+    "rankingUrl": "https://github.com/search?q=topic%3Acrm+archived%3Afalse+fork%3Afalse&type=repositories&s=stars&o=desc",
+    "scope": "客户关系与业务跟进工具；不代表全球创业、就业或商业服务总榜。",
+    "method": "前20逐项检查元数据与适用性；4项README/部署边界深读；4项按自动化/知识库/客服任务补充，未并入前20排名。",
+    "notice": "Star仅表示关注度；工具能力不证明当地需求、付费意愿或增量利润。网站仅介绍项目，不复制或部署这些项目代码。",
+    "verification": "公开原件与API快照已核对；未安装项目，未接入商家系统，未开展收益试验。"
+  },
+  "top20": [
+    {
+      "rank": 1,
+      "repo": "twentyhq/twenty",
+      "name": "twenty",
+      "url": "https://github.com/twentyhq/twenty",
+      "stars": 62188,
+      "license": "NOASSERTION",
+      "useCase": "客户、商机、任务与自定义销售流程。",
+      "limitation": "面向技术团队；混合许可与企业功能须逐项核查，不能假定小店开箱即用。",
+      "source": "GitHub API 元数据与项目简介；前20中仅4项深读",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "rank": 2,
+      "repo": "frappe/erpnext",
+      "name": "erpnext",
+      "url": "https://github.com/frappe/erpnext",
+      "stars": 42115,
+      "license": "GPL-3.0",
+      "useCase": "批发/工厂的订单、库存、物料和成本记录。",
+      "limitation": "完整ERP实施负担较重；中国账务/税务适配与实际业务接口未验证。",
+      "source": "GitHub API 元数据与项目简介；前20中仅4项深读",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "rank": 3,
+      "repo": "hcengineering/platform",
+      "name": "platform",
+      "url": "https://github.com/hcengineering/platform",
+      "stars": 28324,
+      "license": "EPL-2.0",
+      "useCase": "团队协作、任务交接与项目资料集中。",
+      "limitation": "协作平台不直接证明获客或增利，国内渠道和小店易用性未验证。",
+      "source": "GitHub API 元数据与项目简介；前20中仅4项深读",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "rank": 4,
+      "repo": "monicahq/monica",
+      "name": "monica",
+      "url": "https://github.com/monicahq/monica",
+      "stars": 26014,
+      "license": "AGPL-3.0",
+      "useCase": "个人关系和联系提醒，可参考服务者的客户维护。",
+      "limitation": "个人关系管理不是营销系统，不能据此证明收入增长。",
+      "source": "GitHub API 元数据与项目简介；前20中仅4项深读",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "rank": 5,
+      "repo": "nocobase/nocobase",
+      "name": "nocobase",
+      "url": "https://github.com/nocobase/nocobase",
+      "stars": 25251,
+      "license": "NOASSERTION",
+      "useCase": "定制业务表单、台账和流程的搭建候选。",
+      "limitation": "API未识别标准SPDX许可；部署、插件边界和总费用未验证。",
+      "source": "GitHub API 元数据与项目简介；前20中仅4项深读",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "rank": 6,
+      "repo": "krayin/laravel-crm",
+      "name": "laravel-crm",
+      "url": "https://github.com/krayin/laravel-crm",
+      "stars": 24341,
+      "license": "MIT",
+      "useCase": "销售线索、客户和商机管理候选。",
+      "limitation": "实际维护、中文业务流程及微信等接口未验证。",
+      "source": "GitHub API 元数据与项目简介；前20中仅4项深读",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "rank": 7,
+      "repo": "aureuserp/aureuserp",
+      "name": "aureuserp",
+      "url": "https://github.com/aureuserp/aureuserp",
+      "stars": 12434,
+      "license": "MIT",
+      "useCase": "ERP与业务管理候选。",
+      "limitation": "实施成熟度、国内适配和使用成本需进一步核验。",
+      "source": "GitHub API 元数据与项目简介；前20中仅4项深读",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "rank": 8,
+      "repo": "akaunting/akaunting",
+      "name": "akaunting",
+      "url": "https://github.com/akaunting/akaunting",
+      "stars": 10378,
+      "license": "NOASSERTION",
+      "useCase": "账务、账单与业务支出整理思路。",
+      "limitation": "API未识别标准SPDX许可；不能视作中国税务发票能力。",
+      "source": "GitHub API 元数据与项目简介；前20中仅4项深读",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "rank": 9,
+      "repo": "idurar/idurar-erp-crm",
+      "name": "idurar-erp-crm",
+      "url": "https://github.com/idurar/idurar-erp-crm",
+      "stars": 8997,
+      "license": "AGPL-3.0",
+      "useCase": "客户、报价、账单与业务管理候选。",
+      "limitation": "本轮未运行；本地化、维护及接口适用性待核实。",
+      "source": "GitHub API 元数据与项目简介；前20中仅4项深读",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "rank": 10,
+      "repo": "ever-co/gauzy",
+      "name": "gauzy",
+      "url": "https://github.com/ever-co/gauzy",
+      "stars": 8946,
+      "license": "AGPL-3.0",
+      "useCase": "项目、工时及团队业务管理候选。",
+      "limitation": "范围较大，不适合未经验证就整套导入。",
+      "source": "GitHub API 元数据与项目简介；前20中仅4项深读",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "rank": 11,
+      "repo": "Dolibarr/dolibarr",
+      "name": "dolibarr",
+      "url": "https://github.com/Dolibarr/dolibarr",
+      "stars": 7963,
+      "license": "GPL-3.0",
+      "useCase": "联系人、供应商、订单、库存管理候选。",
+      "limitation": "本地财税和国内渠道适配未验证。",
+      "source": "GitHub API 元数据与项目简介；前20中仅4项深读",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "rank": 12,
+      "repo": "macro-inc/macro",
+      "name": "macro",
+      "url": "https://github.com/macro-inc/macro",
+      "stars": 6980,
+      "license": "AGPL-3.0",
+      "useCase": "邮件、文档、任务和客户资料统一。",
+      "limitation": "业务采用率、隐性人工和实际经营收益未验证。",
+      "source": "GitHub API 元数据与项目简介；前20中仅4项深读",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "rank": 13,
+      "repo": "openblocks-dev/openblocks",
+      "name": "openblocks",
+      "url": "https://github.com/openblocks-dev/openblocks",
+      "stars": 6245,
+      "license": "AGPL-3.0",
+      "useCase": "搭建内部业务界面和资料工具的候选。",
+      "limitation": "本轮未验证维护状态与运行，不可直接作为生产建议。",
+      "source": "GitHub API 元数据与项目简介；前20中仅4项深读",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "rank": 14,
+      "repo": "SuiteCRM/SuiteCRM",
+      "name": "SuiteCRM",
+      "url": "https://github.com/SuiteCRM/SuiteCRM",
+      "stars": 5912,
+      "license": "AGPL-3.0",
+      "useCase": "客户跟进、销售过程和支持管理候选。",
+      "limitation": "实际易用性、插件费用、迁移及实施成本未验证。",
+      "source": "GitHub API 元数据与项目简介；前20中仅4项深读",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "rank": 15,
+      "repo": "melgarafael/DeskcommCRM",
+      "name": "DeskcommCRM",
+      "url": "https://github.com/melgarafael/DeskcommCRM",
+      "stars": 5729,
+      "license": "MIT",
+      "useCase": "聊天销售与客户跟进流程参考。",
+      "limitation": "WhatsApp等国外渠道不能推作微信/抖音直接可用。",
+      "source": "GitHub API 元数据与项目简介；前20中仅4项深读",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "rank": 16,
+      "repo": "ArnasDon/wacrm",
+      "name": "wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "stars": 4551,
+      "license": "MIT",
+      "useCase": "聊天客户管理的候选。",
+      "limitation": "国外通信渠道、使用条款与国内需求均需另行核验。",
+      "source": "GitHub API 元数据与项目简介；前20中仅4项深读",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "rank": 17,
+      "repo": "Volmarg/personal-management-system",
+      "name": "personal-management-system",
+      "url": "https://github.com/Volmarg/personal-management-system",
+      "stars": 4204,
+      "license": "MIT",
+      "useCase": "个人资料和任务管理的参考。",
+      "limitation": "与具体商业交易距离较远，不作为赚钱工具优先推荐。",
+      "source": "GitHub API 元数据与项目简介；前20中仅4项深读",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "rank": 18,
+      "repo": "frappe/crm",
+      "name": "crm",
+      "url": "https://github.com/frappe/crm",
+      "stars": 4123,
+      "license": "AGPL-3.0",
+      "useCase": "线索、商机、任务和跟进阶段。",
+      "limitation": "develop为开发分支；版本需匹配，国外通信集成不等于国内渠道可用。",
+      "source": "GitHub API 元数据与项目简介；前20中仅4项深读",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "rank": 19,
+      "repo": "espocrm/espocrm",
+      "name": "espocrm",
+      "url": "https://github.com/espocrm/espocrm",
+      "stars": 3720,
+      "license": "AGPL-3.0",
+      "useCase": "客户、线索、销售机会与服务支持记录。",
+      "limitation": "自托管和扩展需维护；付费扩展与国内渠道未验证。",
+      "source": "GitHub API 元数据与项目简介；前20中仅4项深读",
+      "checkedAt": "2026-12-13"
+    },
+    {
+      "rank": 20,
+      "repo": "InvoicePlane/InvoicePlane",
+      "name": "InvoicePlane",
+      "url": "https://github.com/InvoicePlane/InvoicePlane",
+      "stars": 3312,
+      "license": "NOASSERTION",
+      "useCase": "客户、报价、账单与付款记录思路。",
+      "limitation": "API未识别标准SPDX许可；不是中国税务开票能力的证明。",
+      "source": "GitHub API 元数据与项目简介；前20中仅4项深读",
+      "checkedAt": "2026-12-13"
+    }
+  ],
+  "featured": [
+    {
+      "id": "frappe-crm",
+      "name": "Frappe CRM",
+      "repo": "frappe/crm",
+      "summary": "把询价、商机、任务和下一次跟进放在同一条记录中。",
+      "category": [
+        "local",
+        "business",
+        "individual"
+      ],
+      "covers": [
+        "询单登记",
+        "报价跟进",
+        "客户台账"
+      ],
+      "license": "AGPL-3.0",
+      "limitation": "需选择匹配的稳定版本；电话/WhatsApp集成不能等同于微信、美团或抖音接入。托管、第三方通信及模型费用另计。",
+      "verification": "已深读README、版本说明与许可；未安装、未接入业务、未验证增利。",
+      "url": "https://github.com/frappe/crm",
+      "stars": 4123,
+      "checkedAt": "2026-12-13",
+      "pool": "top20",
+      "rank": 18,
+      "sourceUrls": [
+        "https://github.com/frappe/crm",
+        "https://github.com/frappe/crm/blob/develop/README.md",
+        "https://github.com/frappe/crm/blob/develop/LICENSE"
+      ]
+    },
+    {
+      "id": "twenty",
+      "name": "Twenty",
+      "repo": "twentyhq/twenty",
+      "summary": "用自定义对象、视图与流程搭建适合行业的客户关系管理。",
+      "category": [
+        "business"
+      ],
+      "covers": [
+        "销售阶段",
+        "自定义字段",
+        "客户跟进"
+      ],
+      "license": "AGPL-3.0 为主；含商业许可及MIT例外",
+      "limitation": "面向技术团队，需开发与维护。企业文件另有许可；API的NOASSERTION不能解释为无使用限制。",
+      "verification": "已深读README与混合许可原文；未运行演示或验证国内适配。",
+      "url": "https://github.com/twentyhq/twenty",
+      "stars": 62188,
+      "checkedAt": "2026-12-13",
+      "pool": "top20",
+      "rank": 1,
+      "sourceUrls": [
+        "https://github.com/twentyhq/twenty",
+        "https://github.com/twentyhq/twenty/blob/main/README.md",
+        "https://github.com/twentyhq/twenty/blob/main/LICENSE"
+      ]
+    },
+    {
+      "id": "erpnext",
+      "name": "ERPNext",
+      "repo": "frappe/erpnext",
+      "summary": "关联订单、库存、物料消耗和项目工时，帮助核对交付成本。",
+      "category": [
+        "business"
+      ],
+      "covers": [
+        "订单库存",
+        "物料成本",
+        "项目工时"
+      ],
+      "license": "GPL-3.0",
+      "limitation": "整套ERP实施负担较大，初次试单只参考一段流程。演示环境不是生产部署；国内财税与业务适配未验证。",
+      "verification": "已深读README功能与部署边界，API识别GPL-3.0；未部署、未审计账务结果。",
+      "url": "https://github.com/frappe/erpnext",
+      "stars": 42115,
+      "checkedAt": "2026-12-13",
+      "pool": "top20",
+      "rank": 2,
+      "sourceUrls": [
+        "https://github.com/frappe/erpnext",
+        "https://github.com/frappe/erpnext/blob/develop/README.md",
+        "https://github.com/frappe/erpnext/blob/develop/license.txt"
+      ]
+    },
+    {
+      "id": "espocrm",
+      "name": "EspoCRM",
+      "repo": "espocrm/espocrm",
+      "summary": "管理线索、客户、销售机会和服务记录，并按业务扩展字段。",
+      "category": [
+        "local",
+        "business",
+        "individual"
+      ],
+      "covers": [
+        "线索管理",
+        "售后记录",
+        "自定义台账"
+      ],
+      "license": "AGPL-3.0",
+      "limitation": "需要服务器维护；本轮未逐项核实扩展价格，也未证明可直接接入中国平台。",
+      "verification": "已深读README、REST API说明与许可；未部署或开展真实客户试验。",
+      "url": "https://github.com/espocrm/espocrm",
+      "stars": 3720,
+      "checkedAt": "2026-12-13",
+      "pool": "top20",
+      "rank": 19,
+      "sourceUrls": [
+        "https://github.com/espocrm/espocrm",
+        "https://github.com/espocrm/espocrm/blob/master/README.md",
+        "https://github.com/espocrm/espocrm/blob/master/LICENSE.txt"
+      ]
+    },
+    {
+      "id": "n8n",
+      "name": "n8n",
+      "repo": "n8n-io/n8n",
+      "summary": "把表单、台账、提醒和人工审批串成可追踪的自动化流程。",
+      "category": [
+        "local",
+        "business",
+        "individual"
+      ],
+      "covers": [
+        "信息流转",
+        "人工审批",
+        "到期提醒"
+      ],
+      "license": "Sustainable Use License；企业部分另有许可",
+      "limitation": "属于fair-code源码可见许可，不能按MIT式开源理解。将其作为收费托管服务前需核对具体许可；连接器、模型和维护有成本。",
+      "verification": "补充候选：已核对README与LICENSE.md；未安装，也未验证任何平台连接器。",
+      "url": "https://github.com/n8n-io/n8n",
+      "stars": 213960,
+      "checkedAt": "2026-12-13",
+      "pool": "supplementary",
+      "rank": null,
+      "sourceUrls": [
+        "https://github.com/n8n-io/n8n",
+        "https://github.com/n8n-io/n8n/blob/master/README.md",
+        "https://github.com/n8n-io/n8n/blob/master/LICENSE.md"
+      ]
+    },
+    {
+      "id": "activepieces",
+      "name": "Activepieces",
+      "repo": "activepieces/activepieces",
+      "summary": "用可视化步骤连接业务工具，设置分支、延时和人工确认。",
+      "category": [
+        "local",
+        "business",
+        "individual"
+      ],
+      "covers": [
+        "表格同步",
+        "任务提醒",
+        "人工确认"
+      ],
+      "license": "社区部分MIT；企业目录商业许可",
+      "limitation": "社区版与企业能力有边界；第三方账号、接口权限、云服务与持续维护需另核实。",
+      "verification": "补充候选：已核对README和根LICENSE的目录例外；未运行真实流程。",
+      "url": "https://github.com/activepieces/activepieces",
+      "stars": 26045,
+      "checkedAt": "2026-12-13",
+      "pool": "supplementary",
+      "rank": null,
+      "sourceUrls": [
+        "https://github.com/activepieces/activepieces",
+        "https://github.com/activepieces/activepieces/blob/main/README.md",
+        "https://github.com/activepieces/activepieces/blob/main/LICENSE"
+      ]
+    },
+    {
+      "id": "dify",
+      "name": "Dify",
+      "repo": "langgenius/dify",
+      "summary": "以知识库和AI流程辅助整理产品资料、检索规则和生成待审草稿。",
+      "category": [
+        "business",
+        "individual"
+      ],
+      "covers": [
+        "产品知识检索",
+        "资料草稿",
+        "AI流程"
+      ],
+      "license": "Dify修改版Apache-2.0，含附加条件",
+      "limitation": "多租户服务与前端标识有附加许可条件。模型调用、数据治理、复核和服务器另有成本；不能自动编价格、参数和交期。",
+      "verification": "补充候选：已核对README与LICENSE全文；未接入模型或验证输出准确率。",
+      "url": "https://github.com/langgenius/dify",
+      "stars": 162919,
+      "checkedAt": "2026-12-13",
+      "pool": "supplementary",
+      "rank": null,
+      "sourceUrls": [
+        "https://github.com/langgenius/dify",
+        "https://github.com/langgenius/dify/blob/main/README.md",
+        "https://github.com/langgenius/dify/blob/main/LICENSE"
+      ]
+    },
+    {
+      "id": "chatwoot",
+      "name": "Chatwoot",
+      "repo": "chatwoot/chatwoot",
+      "summary": "集中处理网站、邮件等客户对话，记录分派、联系人和服务历史。",
+      "category": [
+        "local",
+        "business",
+        "individual"
+      ],
+      "covers": [
+        "咨询接待",
+        "对话分派",
+        "售后追踪"
+      ],
+      "license": "核心部分MIT；enterprise目录另有许可",
+      "limitation": "官方列出的国外通信渠道不代表微信、美团、抖音可直接接入；AI与企业功能、服务费用需核查。",
+      "verification": "补充候选：已核对README和根LICENSE；未验证渠道或实际客服收益。",
+      "url": "https://github.com/chatwoot/chatwoot",
+      "stars": 41357,
+      "checkedAt": "2026-12-13",
+      "pool": "supplementary",
+      "rank": null,
+      "sourceUrls": [
+        "https://github.com/chatwoot/chatwoot",
+        "https://github.com/chatwoot/chatwoot/blob/develop/README.md",
+        "https://github.com/chatwoot/chatwoot/blob/develop/LICENSE"
+      ]
+    }
+  ]
+}
