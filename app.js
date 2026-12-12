@@ -185,7 +185,6 @@
     $('plan-opportunity').innerHTML=D.opportunities.map(o=>`<option value="${o.id}">${esc(o.industry)}</option>`).join('');$('plan-opportunity').addEventListener('change',describePlan);
     document.querySelectorAll('.readiness input').forEach(c=>c.addEventListener('change',readiness));$('save-plan').addEventListener('click',savePlan);$('download-plan').addEventListener('click',downloadPlan);
     $('clear-plan').addEventListener('click',()=>{try{localStorage.removeItem(storageKey);}catch{}$('plan-city').value='';$('plan-period').value='';document.querySelectorAll('.readiness input').forEach(c=>c.checked=false);$('plan-opportunity').selectedIndex=0;describePlan();readiness();$('plan-feedback').textContent='本机保存的计划已清除。';});
-    $('download-research').addEventListener('click',()=>download('实益_研究索引_2026-12-13.json',JSON.stringify(D,null,2),'application/json;charset=utf-8'));
     $('menu-toggle').addEventListener('click',()=>{const open=$('menu-toggle').getAttribute('aria-expanded')!=='true';$('menu-toggle').setAttribute('aria-expanded',open);$('menu-toggle').setAttribute('aria-label',open?'关闭导航菜单':'打开导航菜单');$('mobile-nav').hidden=!open;});
     $('mobile-nav').querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{$('mobile-nav').hidden=true;$('menu-toggle').setAttribute('aria-expanded','false');$('menu-toggle').setAttribute('aria-label','打开导航菜单');}));
     renderOpportunities();renderProjects();renderRanking();renderSources();updateCalc();restorePlan();describePlan();readiness();

@@ -2,6 +2,8 @@
 
 面向中国二三线城市的商业机会研究网站。围绕本地门店、小微企业与个人，连接具体服务、GitHub工具、全球一手原件、收益核算与试单准备。
 
+[打开已部署的网站](https://wulinjun007.github.io/local-value-atlas/)
+
 ## 使用
 
 纯静态 HTML / CSS / JavaScript，无依赖安装或构建步骤。
@@ -39,6 +41,9 @@ GitHub Star只是关注度，许可证按原始文件与使用方式另核。n8n
 ```sh
 node --check app.js
 node --test qa/math.test.cjs
+python3 scripts/sync-data.py --check
 ```
+
+更新research中的机会、项目或全球原件JSON后，运行 `python3 scripts/sync-data.py` 同步页面数据和可直接下载的research-index.json。运行网站本身无需此步骤或Python环境。
 
 其他内容、浏览器交互及部署验收见 `qa/验收记录.md`。界面与SVG插画原创，设计语言参考Apple公开官网，不使用Apple商标，亦无隶属关系。
