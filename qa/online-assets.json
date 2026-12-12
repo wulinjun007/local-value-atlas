@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-13",
+  "code_commit": "9d15b2474fea147a310fa4fcfef45e36df286ab8",
+  "assets": [
+    {
+      "asset": "index.html",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "d661da547f6810dbfd079c6c3530d14f19d78e0a7aa6df73f77e740afc008896",
+      "local_sha256": "d661da547f6810dbfd079c6c3530d14f19d78e0a7aa6df73f77e740afc008896"
+    },
+    {
+      "asset": "styles.css",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "736c27081e98692260022ac61960c10490a00322849f0ecb02fc18a6d4345145",
+      "local_sha256": "736c27081e98692260022ac61960c10490a00322849f0ecb02fc18a6d4345145"
+    },
+    {
+      "asset": "app.js",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "349184d7b228a5655e2a40affeeb81297d3d9b99bba433307a46e16224161378",
+      "local_sha256": "349184d7b228a5655e2a40affeeb81297d3d9b99bba433307a46e16224161378"
+    },
+    {
+      "asset": "data.js",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "1e4625ae18ad1c31190879a233c92422a346d8de59dc49a9bee595c7383dc6ff",
+      "local_sha256": "1e4625ae18ad1c31190879a233c92422a346d8de59dc49a9bee595c7383dc6ff"
+    },
+    {
+      "asset": "math.js",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "01fb553877c000de0978f7615dd0724b16de56971d79b16f0c8ca1019648ba67",
+      "local_sha256": "01fb553877c000de0978f7615dd0724b16de56971d79b16f0c8ca1019648ba67"
+    },
+    {
+      "asset": "hero.svg",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "497027b71a198d3f31738c352beb322b013b79f6f4d5bcb8bd451c4948f9812d",
+      "local_sha256": "497027b71a198d3f31738c352beb322b013b79f6f4d5bcb8bd451c4948f9812d"
+    },
+    {
+      "asset": "favicon.svg",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "0d63575dc28d8c0d30c6233a290715cdedce839d3842f5272436e503ea497790",
+      "local_sha256": "0d63575dc28d8c0d30c6233a290715cdedce839d3842f5272436e503ea497790"
+    },
+    {
+      "asset": "research-index.json",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "5a896e4e6b659207d65fc6d8f42a2538203a3630d9806407e295cc63c05ec81b",
+      "local_sha256": "5a896e4e6b659207d65fc6d8f42a2538203a3630d9806407e295cc63c05ec81b"
+    }
+  ]
+}
