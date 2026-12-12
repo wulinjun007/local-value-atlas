@@ -44,7 +44,8 @@
   function renderOpportunities() {
     const q = state.query.trim().toLocaleLowerCase();
     const list = D.opportunities.filter(o => (state.audience === 'all' || o.audience === state.audience) && (!q || [o.title,o.industry,o.summary,o.payer,o.environment,...o.deliverables].join(' ').toLocaleLowerCase().includes(q)));
-    const visible = state.expanded || state.audience !== 'all' || q ? list : list.slice(0,6);
+    const previewIds = ['home-service','repeat-visits','quote-followup','creative-studio','skilled-person','digital-freelance'];
+    const visible = state.expanded || state.audience !== 'all' || q ? list : previewIds.map(id=>list.find(o=>o.id===id)).filter(Boolean);
     $('opportunity-count').textContent = `${list.length} 个方向`;
     $('audience-context').textContent = audiencesContext[state.audience];
     $('opportunity-empty').hidden = list.length !== 0;
@@ -153,7 +154,7 @@
     const labels={orders:'新增完工订单_笔',margin:'每单贡献毛利_元',savings:'已实现节省_元',marketing:'新增营销支出_元',fee:'服务费_元',losses:'其他新增成本损失_元',cash:'服务方现金成本_元',hours:'全部工时_小时',hourly:'劳动计价_元每小时',customer:'客户增量经营收益_元',provider:'服务方扣劳动后收益_元',breakEven:'盈亏平衡增量订单_笔',customerCost:'客户新增成本合计_元',contribution:'订单贡献合计_元',revenue:'已履约实收_元',cost:'全部所填成本_元',target:'目标劳动计价_元每小时',income:'个人净收入_元',economic:'扣目标劳动后的余量_元'};
     const rows=[['类型','项目','数值'],['说明','状态','假设演算_不是实际收益或预测'],['说明','模式',lastCalc.mode==='service'?'经营服务':'个人接单']];
     for(const [k,v]of Object.entries(lastCalc.input))rows.push(['输入',labels[k]||k,v]);
-    for(const [k,v]of Object.entries(lastCalc.result))rows.push(['结果',labels[k]||k,v===null?'无法靠增单回本':v]);
+    for(const [k,v]of Object.entries(lastCalc.result))rows.push(['结果',lastCalc.mode==='personal'&&k==='hourly'?'实际时薪_元每小时':labels[k]||k,v===null?'无法靠增单回本':v]);
     const csv=rows.map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\r\n');download('实益_假设收益测算.csv','\ufeff'+csv,'text/csv;charset=utf-8');notify('测算已导出，保留了输入与计算结果。');
   }
   const storageKey='local-value-atlas-plan-v1';
