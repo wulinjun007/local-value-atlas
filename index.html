@@ -5,39 +5,58 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#f5f5f7">
   <meta name="description" content="面向二三线城市，探索本地门店、小微企业与个人的商业机会。比较GitHub 项目与全球一手研究，计算双方收益，建立可验证的试单计划。">
-  <title>实益 · 让好生意，有据可循</title>
+  <title>实益 · 本地生意，算清再接</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css">
   <script src="./data.js" defer></script>
   <script src="./math.js" defer></script>
   <script src="./app.js" defer></script>
+  <link rel="stylesheet" href="./atlas.css">
+  <script src="./margin.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">跳到正文</a>
   <header class="site-header">
     <nav class="nav-wrap" aria-label="主导航">
       <a class="brand" href="#" aria-label="实益首页"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M5 19V10l9-5 9 5v9l-9 5z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m5 10 9 5 9-5M14 15v9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m10 8 9 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>实益</span></a>
-      <div class="desktop-links"><a href="#opportunities">机会图谱</a><a href="#projects">GitHub 项目</a><a href="#global">全球参照</a><a href="#calculator">收益测算</a></div>
-      <a class="nav-cta" href="#plan">建立试单计划</a>
+      <div class="desktop-links"><a href="#opportunities">找生意</a><a href="./workbench.html">工作流实测</a><a href="./guide.html">走访手册</a><a href="#projects">经营工具</a><a href="#global">全球参照</a><a href="#calculator">收益测算</a></div>
+      <a class="nav-cta" href="#plan">做试单计划</a>
       <button class="menu-button" id="menu-toggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span></button>
     </nav>
-    <nav id="mobile-nav" class="mobile-nav" aria-label="手机导航" hidden><a href="#opportunities">机会图谱</a><a href="#projects">GitHub 项目</a><a href="#global">全球参照</a><a href="#calculator">收益测算</a><a href="#plan">建立试单计划</a></nav>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="手机导航" hidden><a href="#opportunities">找生意</a><a href="./workbench.html">工作流实测</a><a href="./guide.html">走访手册</a><a href="#projects">经营工具</a><a href="#global">全球参照</a><a href="#calculator">收益测算</a><a href="#plan">做试单计划</a></nav>
   </header>
   <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy wrap">
-        <p class="hero-context">为二三线城市，寻找具体的商业机会</p>
-        <h1 id="hero-title">让好生意，<br>有据可循。</h1>
-        <p class="hero-description">从门店、小微企业到个人。<br>找到能交付、能算账、可验证的方向。</p>
-        <div class="hero-actions"><a class="button primary" href="#opportunities">探索适合的方向</a><a class="text-link" href="#calculator">先算一笔账 <span aria-hidden="true">›</span></a></div>
+    <section class="opening wrap" aria-labelledby="hero-title">
+      <div class="lead">
+        <h1 id="hero-title">这单生意，能多赚多少？</h1>
+        <p>给二三线城市的门店、小微企业和接单人。<br>先找一笔流失的订单，再算值不值得接。</p>
       </div>
-      <figure class="hero-figure wrap"><img src="./hero.svg" width="1200" height="440" alt="社区门店、小型企业与个人工作室组成的原创微缩城市插画"><figcaption>从身边的真实需求，连接具体的服务。</figcaption></figure>
-      <div class="research-strip wrap"><span><b id="opportunity-total">13</b> 个具体场景</span><span>GitHub 前 <b>20</b> 重新核查</span><span><b id="source-total">10</b> 项全球一手原件</span><span class="strip-date">研究更新 <time datetime="2026-12-13">2026.12.13</time></span></div>
+      <figure class="cover">
+        <img src="./media/street.webp" width="1672" height="941" alt="街边洗护店的店主在柜台查看手机，AI 生成的情境配图" fetchpriority="high">
+        <figcaption>
+          <p>上门清洗 · 合成案例</p>
+          <h2>六条咨询，<br>哪两条该回？</h2>
+          <a class="button" href="./workbench.html#demo">逐条看怎么处理 <span aria-hidden="true">›</span></a>
+        </figcaption>
+      </figure>
+      <div class="quick-start"><a href="#opportunities">看 <b id="opportunity-total">13</b> 种接单场景</a><a href="#calculator">算一笔账</a><a href="./workbench.html#rank">比较 20 个工作流</a><a href="#global">查 <b id="source-total">10</b> 份全球资料</a></div>
     </section>
-
+    <section class="reality"><div class="wrap reality-layout">
+      <div><h2>店里还有多少空档？</h2>
+      <p>即使每个空档都能换来一笔新订单，报价也得让双方都能保本。拖动滑块，看看什么时候能谈成。</p>
+      <p class="note">假设每单贡献 80 元，另花 300 元做推广。你的成本为现金 150 元，加上 8 小时 × 100 元。暂不计税费与其他损失。</p>
+      <a class="text-link" href="#calculator" id="carry-volume">带入完整测算 ›</a></div>
+      <div class="negotiation">
+        <label for="capacity">最多能多做 <output id="cap" for="capacity">15</output> 笔</label>
+        <input type="range" id="capacity" min="0" max="40" step="1" value="15">
+        <div class="bar-label">店主付得起的上限 <b id="ceiling"></b></div><div class="track"><i id="ceiling-bar"></i></div>
+        <div class="bar-label">你的保本价 <b>¥950</b></div><div class="track"><i id="floor-bar"></i></div>
+        <p aria-live="polite" id="gap"></p>
+      </div>
+    </div></section>
     <section class="section opportunities-section" id="opportunities" aria-labelledby="opportunity-title">
       <div class="wrap">
-        <div class="section-heading"><div><p class="section-kicker">机会图谱</p><h2 id="opportunity-title">从你能接触的人开始。</h2></div><p>看清谁付款、价值从哪来，<br>再决定值得解决什么。</p></div>
+        <div class="section-heading"><div><p class="section-kicker">找生意</p><h2 id="opportunity-title">你能接触到谁？</h2></div><p>看清谁付款、价值从哪来，<br>再决定值得解决什么。</p></div>
         <div class="explore-controls"><div class="segmented" role="group" aria-label="按服务对象筛选"><button data-audience="all" class="active" aria-pressed="true">全部方向</button><button data-audience="local" aria-pressed="false">本地门店</button><button data-audience="business" aria-pressed="false">小微企业</button><button data-audience="individual" aria-pressed="false">个人</button></div><label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><input id="opportunity-search" type="search" aria-label="搜索机会" placeholder="搜索行业、场景或能力"></label></div>
         <div class="filter-context"><p id="audience-context">先看真实客户、剩余产能与可修复的损失。城市等级本身不代表需求。</p><span id="opportunity-count" aria-live="polite"></span></div>
         <div id="opportunity-grid" class="opportunity-grid"></div>
@@ -47,20 +66,20 @@
     </section>
 
     <section class="section tool-section" id="projects" aria-labelledby="tools-title">
-      <div class="wrap"><div class="section-heading"><div><p class="section-kicker">GitHub 项目</p><h2 id="tools-title">好工具，接在真实问题后面。</h2></div><p>从客户跟进到交付自动化。<br>了解适用范围，也了解边界。</p></div>
+      <div class="wrap"><div class="section-heading"><div><p class="section-kicker">GitHub 项目</p><h2 id="tools-title">这一步，用什么工具？</h2></div><p>从客户跟进到交付自动化。<br>了解适用范围，也了解边界。</p></div>
         <div class="tool-toolbar"><div class="chip-group" role="group" aria-label="按工具用途筛选"><button class="chip active" data-tool="all" aria-pressed="true">全部</button><button class="chip" data-tool="crm" aria-pressed="false">客户与订单</button><button class="chip" data-tool="automation" aria-pressed="false">流程与 AI</button><button class="chip" data-tool="support" aria-pressed="false">服务与沟通</button></div><span id="tool-count" class="secondary-text" aria-live="polite"></span></div>
         <div id="project-grid" class="project-grid"></div>
         <details class="top20-details"><summary>查看本轮 GitHub 前 20 与检索方法 <span class="plus" aria-hidden="true">+</span></summary><div class="details-content"><p id="ranking-method"></p><p>Star 表示关注度，不是质量、商用许可或盈利证明。精选工具包含补充候选，与原榜区分。许可证须按具体版本、文件和使用方式重新确认。</p><a class="text-link" id="ranking-link" href="https://github.com/search?q=topic%3Acrm+archived%3Afalse+fork%3Afalse&type=repositories&s=stars&o=desc" target="_blank" rel="noopener noreferrer">打开 GitHub 原榜 <span aria-hidden="true">↗</span></a><div class="table-scroll"><table><caption class="sr-only">2026年12月13日 GitHub CRM领域前20</caption><thead><tr><th scope="col">排名</th><th scope="col">仓库</th><th scope="col">Star 快照</th><th scope="col">许可</th><th scope="col">与本任务的关系</th></tr></thead><tbody id="top20-body"></tbody></table></div><a id="download-research" class="button secondary" href="./research-index.json" download="实益_研究索引_2026-12-13.json">下载研究索引 JSON</a></div></details>
       </div>
     </section>
 
-    <section class="global-section section" id="global" aria-labelledby="global-title"><div class="wrap"><div class="section-heading"><div><p class="section-kicker">全球参照</p><h2 id="global-title">把视野打开。<br>把证据落地。</h2></div><p>借鉴全球的方法与实践，<br>回到本地检验是否成立。</p></div>
+    <section class="global-section section" id="global" aria-labelledby="global-title"><div class="wrap"><div class="section-heading"><div><p class="section-kicker">全球参照</p><h2 id="global-title">别处怎么做，有什么局限？</h2></div><p>借鉴全球的方法与实践，<br>回到本地检验是否成立。</p></div>
       <div class="world-overview"><div class="world-copy"><span class="small-label">跨地区，一手原件</span><h3>可迁移的是方法。<br>结果要在当地重验。</h3><p>机构研究、原始试验与厂商功能各有用途。逐项标明它们能支持什么，不能证明什么。</p><div class="world-legend"><span>英国</span><span>美国</span><span>欧洲</span><span>印度</span><span>非洲</span></div></div><svg viewBox="0 0 620 280" class="world-drawing" role="img" aria-label="跨地区研究连接示意图，不表示市场规模"><defs><pattern id="mapDots" x="0" y="0" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2" fill="#c6d2dd"/></pattern></defs><path d="m30 55 62-33 74 6 30 44-28 39-43 9-20 42-24-9-8-48-39-7zm114 97 33 8 26 50-22 53-21-24-11-43zm117-102 37-22 48 18 23-16 65 13 32-9 56 28 20 35-39 17-36-6-25 27-22-21-16 40-23-3-20-44-35-10-18 14-27-22-21 2zm22 72 47-4 30 31-14 65-25 16-23-35-11-37zm192 69 29-7 38 24-3 27-46-5-17-19z" fill="url(#mapDots)"/><g fill="none" stroke="#0071e3" stroke-width="1.2" opacity=".28"><path d="M104 89Q196-11 301 74Q359 53 411 116M301 74Q276 123 330 173M104 89Q232 208 411 116"/></g><g fill="#0071e3" stroke="#fff" stroke-width="4"><circle cx="104" cy="89" r="7"/><circle cx="301" cy="74" r="7"/><circle cx="411" cy="116" r="7"/><circle cx="330" cy="173" r="7"/></g></svg></div>
       <div class="source-toolbar"><div class="chip-group" role="group" aria-label="按证据类型筛选"><button class="chip active" data-source="all" aria-pressed="true">全部原件</button><button class="chip" data-source="method" aria-pressed="false">研究方法</button><button class="chip" data-source="research" aria-pressed="false">实证研究</button><button class="chip" data-source="practice" aria-pressed="false">产品与实践</button></div><span id="source-count" class="secondary-text" aria-live="polite"></span></div>
       <div id="source-list" class="source-list"></div>
     </div></section>
 
-    <section class="section calculator-section" id="calculator" aria-labelledby="calculator-title"><div class="wrap"><div class="section-heading"><div><p class="section-kicker">收益测算</p><h2 id="calculator-title">两笔账，都算清楚。</h2></div><p>客户能获得价值，<br>你也要留下可持续的收益。</p></div>
+    <section class="section calculator-section" id="calculator" aria-labelledby="calculator-title"><div class="wrap"><div class="section-heading"><div><p class="section-kicker">收益测算</p><h2 id="calculator-title">店主赚多少，你能留多少？</h2></div><p>客户能获得价值，<br>你也要留下可持续的收益。</p></div>
       <div class="calculator"><div class="calculator-inputs"><div class="segmented compact" role="group" aria-label="测算模式"><button class="active" data-calc-mode="service" aria-pressed="true">经营服务</button><button data-calc-mode="personal" aria-pressed="false">个人接单</button></div><p class="simulation-label">假设演算 · 可修改数值，不是收益预测</p>
         <form id="service-form" class="calc-form" novalidate><fieldset><legend>客户这一侧</legend><div class="input-grid"><label>新增完工订单（笔）<input type="number" name="orders" id="orders" value="30" min="0" max="10000000" step="1" required></label><label>每单贡献毛利（元）<input type="number" name="margin" id="margin" value="80" min="0" max="100000000" step="0.01" required></label><label>已实现成本节省（元）<input type="number" name="savings" id="savings" value="0" min="0" max="100000000" step="0.01" required></label><label>新增营销支出（元）<input type="number" name="marketing" id="marketing" value="300" min="0" max="100000000" step="0.01" required></label><label>支付给你的服务费（元）<input type="number" name="fee" id="fee" value="1200" min="0" max="100000000" step="0.01" required></label><label>其他新增成本与损失（元）<input type="number" name="losses" id="losses" value="0" min="0" max="100000000" step="0.01" required></label></div></fieldset><fieldset><legend>你这一侧</legend><div class="input-grid"><label>工具、交通等现金成本（元）<input type="number" name="cash" id="cash" value="150" min="0" max="100000000" step="0.01" required></label><label>完整交付工时（小时）<input type="number" name="hours" id="hours" value="8" min="0" max="100000" step="0.1" required></label><label>你的劳动计价（元／小时）<input type="number" name="hourly" id="hourly" value="100" min="0" max="1000000" step="0.01" required></label></div></fieldset></form>
         <form id="personal-form" class="calc-form" hidden novalidate><fieldset><legend>个人实际接单</legend><div class="input-grid"><label>本期已履约实收（元）<input type="number" id="personal-revenue" value="3000" min="0" max="100000000" step="0.01" required></label><label>耗材、交通、工具等成本（元）<input type="number" id="personal-cost" value="500" min="0" max="100000000" step="0.01" required></label><label>全部投入工时（小时）<input type="number" id="personal-hours" value="25" min="0.1" max="100000" step="0.1" required></label><label>目标劳动计价（元／小时）<input type="number" id="personal-target" value="100" min="0" max="1000000" step="0.01" required></label></div></fieldset><p class="note">工时包括找客户、沟通、交通、制作、交付和返工。实收应扣除退款；成本包括本期应分摊的必要开支。</p></form>
@@ -68,16 +87,16 @@
       </div><div class="calculator-results" aria-live="polite" aria-atomic="true"><span class="small-label">按当前输入计算</span><div class="result-block"><h3 id="result-label-one">客户增量经营收益</h3><p class="result-number" id="result-one">¥900</p><p id="result-note-one">扣除营销、服务费及其他新增成本后。</p></div><div class="result-block"><h3 id="result-label-two">你的收益，计入劳动成本后</h3><p class="result-number secondary-result" id="result-two">¥250</p><p id="result-note-two">尚未扣税费与未列入的固定开支。</p></div><div class="break-even"><span id="break-label">覆盖客户投入所需增量订单</span><strong id="break-value">19 笔</strong></div><p id="calc-verdict" class="calc-verdict"></p><details class="formula"><summary>查看公式与口径</summary><p id="formula-content"></p></details></div></div>
     </div></section>
 
-    <section class="section evidence-section" id="evidence" aria-labelledby="evidence-title"><div class="wrap"><div class="section-heading"><div><p class="section-kicker">证据标准</p><h2 id="evidence-title">每前进一步，<br>多一份真实依据。</h2></div><p>有兴趣、愿意付费、客户获利、可以复制。<br>它们是四个不同的判断。</p></div><div class="evidence-steps">
+    <section class="section evidence-section" id="evidence" aria-labelledby="evidence-title"><div class="wrap"><div class="section-heading"><div><p class="section-kicker">证据标准</p><h2 id="evidence-title">怎么知道真的多赚了？</h2></div><p>有兴趣、愿意付费、客户获利、可以复制。<br>它们是四个不同的判断。</p></div><div class="evidence-steps">
       <details open><summary><span class="evidence-step">1</span><span><b>问题真实</b><small>最近一次损失，能回到原件。</small></span><span class="plus" aria-hidden="true">+</span></summary><div><p>查看原始询单、漏单、错报、退款和完整工作过程，同时听付款者、操作者与拒绝者的意见。</p><p class="evidence-limit">能支持问题存在，不能证明整个城市都有需求。</p></div></details>
       <details><summary><span class="evidence-step">2</span><span><b>有人购买</b><small>明确范围、价格和责任，实际付费。</small></span><span class="plus" aria-hidden="true">+</span></summary><div><p>保留真实报价、接受与拒绝原因、服务约定和收款，区分熟人支持、促销补贴与正常购买。</p><p class="evidence-limit">能支持特定条件下愿意买，不能证明客户因此获利。</p></div></details>
       <details><summary><span class="evidence-step">3</span><span><b>双方获益</b><small>完整成本，加上可信的比较。</small></span><span class="plus" aria-hidden="true">+</span></summary><div><p>比较现状、人工流程改善与AI辅助。能分组时设置适当对照；只能前后比较时记录价格、季节、人员与营销变化。</p><p class="evidence-limit">小样本只报告观察结果，不把同期增长全部归给方案。</p></div></details>
       <details><summary><span class="evidence-step">4</span><span><b>能够重复</b><small>换客户、换操作者、跨周期再检验。</small></span><span class="plus" aria-hidden="true">+</span></summary><div><p>继续核算新客户获客成本、维护、返工、续购与退出，检查是否依赖大量未计费劳动。</p><p class="evidence-limit">一次成功或另一名AI复核，不足以证明可复制。</p></div></details>
     </div><p class="note">方法参考 GOV.UK 情境研究、NSF I-Corps 客户发现与 World Bank 效果评估。原件见全球参照。</p></div></section>
 
-    <section class="section plan-section" id="plan" aria-labelledby="plan-title"><div class="wrap plan-layout"><div class="plan-intro"><p class="section-kicker">下一步</p><h2 id="plan-title">把一个方向，<br>变成可验证的试单。</h2><p>从一位真实客户、一段具体流程开始。<br>先确定证据与停止条件，再投入更多。</p><p class="local-note"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>计划仅保存在当前浏览器，可下载到本地。</p></div><div class="plan-builder"><label class="field-label" for="plan-opportunity">选择这次要验证的方向</label><select id="plan-opportunity"></select><div class="input-grid plan-inputs"><label>目标城市或商圈<input id="plan-city" type="text" placeholder="例如：一个熟悉的社区" maxlength="80"></label><label>观察周期<input id="plan-period" type="text" placeholder="覆盖完整询单到履约周期" maxlength="80"></label></div><p id="plan-description"></p><fieldset class="readiness"><legend>开始前，先确认四件事</legend><label><input type="checkbox" value="records"><span>能取得授权范围内的原始业务记录</span></label><label><input type="checkbox" value="cost"><span>能核对订单、成本和完整工时</span></label><label><input type="checkbox" value="owner"><span>有明确的付款决策人与交付负责人</span></label><label><input type="checkbox" value="scope"><span>已约定范围、费用与停止条件</span></label></fieldset><p id="readiness-status" class="readiness-status" aria-live="polite">准备项 0 / 4 · 先补齐条件，再进入试单。</p><div class="plan-actions"><button id="save-plan" class="button primary">保存计划</button><button id="download-plan" class="button secondary">下载试单清单</button></div><p id="plan-feedback" class="feedback" role="status"></p><button id="clear-plan" class="text-link small-link">清除本机保存的计划</button></div></div></section>
+    <section class="section plan-section" id="plan" aria-labelledby="plan-title"><div class="wrap plan-layout"><div class="plan-intro"><p class="section-kicker">下一步</p><h2 id="plan-title">约一次小范围试单。</h2><p>从一位真实客户、一段具体流程开始。<br>先确定证据与停止条件，再投入更多。</p><p class="local-note"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>计划仅保存在当前浏览器，可下载到本地。</p></div><div class="plan-builder"><label class="field-label" for="plan-opportunity">选择这次要验证的方向</label><select id="plan-opportunity"></select><div class="input-grid plan-inputs"><label>目标城市或商圈<input id="plan-city" type="text" placeholder="例如：一个熟悉的社区" maxlength="80"></label><label>观察周期<input id="plan-period" type="text" placeholder="覆盖完整询单到履约周期" maxlength="80"></label></div><p id="plan-description"></p><fieldset class="readiness"><legend>开始前，先确认四件事</legend><label><input type="checkbox" value="records"><span>能取得授权范围内的原始业务记录</span></label><label><input type="checkbox" value="cost"><span>能核对订单、成本和完整工时</span></label><label><input type="checkbox" value="owner"><span>有明确的付款决策人与交付负责人</span></label><label><input type="checkbox" value="scope"><span>已约定范围、费用与停止条件</span></label></fieldset><p id="readiness-status" class="readiness-status" aria-live="polite">准备项 0 / 4 · 先补齐条件，再进入试单。</p><div class="plan-actions"><button id="save-plan" class="button primary">保存计划</button><button id="download-plan" class="button secondary">下载试单清单</button></div><p id="plan-feedback" class="feedback" role="status"></p><button id="clear-plan" class="text-link small-link">清除本机保存的计划</button></div></div></section>
   </main>
-  <footer><div class="wrap footer-top"><a class="brand" href="#">实益 <span class="footer-english">Local Value Atlas</span></a><p>从真实需求出发，让判断经得起检验。</p><a href="https://github.com/wulinjun007/local-value-atlas" id="repo-link" target="_blank" rel="noopener noreferrer">网站源码 <span aria-hidden="true">↗</span></a></div><div class="wrap footer-bottom"><p>研究快照：2026.12.13。机会为分析建议，测算为假设演示；本地付费、利润与软件接入均未验证。无账号、无跟踪统计。</p><p>原创界面与插画 · 参考 Apple 的设计语言，与 Apple 无关联。</p></div></footer>
+  <footer><div class="wrap footer-top"><a class="brand" href="#">实益 <span class="footer-english">Local Value Atlas</span></a><p><a href="./guide.html">走访和核账手册</a>　<a href="./workbench.html">工作流实测</a></p><a href="https://github.com/wulinjun007/local-value-atlas" id="repo-link" target="_blank" rel="noopener noreferrer">网站源码 <span aria-hidden="true">↗</span></a></div><div class="wrap footer-bottom"><p>研究快照：2026.12.13。机会为分析建议，测算为假设演示；门店付费和利润尚未核验。模型实测仅用合成记录。无账号、无跟踪统计。</p><p>封面为 AI 生成情境图 · 参考 Apple 的设计语言，与 Apple 无关联。</p></div></footer>
   <aside class="compare-bar" id="compare-bar" aria-label="机会比较" hidden><span id="compare-count">已选 0 个方向</span><button id="open-compare" class="button primary">比较方向</button><button id="clear-compare" class="icon-button" aria-label="清空对比">×</button></aside>
   <dialog id="detail-dialog" aria-labelledby="detail-title"><button class="dialog-close" aria-label="关闭详情">×</button><div id="detail-content"></div></dialog>
   <dialog id="compare-dialog" aria-labelledby="compare-title"><button class="dialog-close" aria-label="关闭比较">×</button><div class="dialog-inner"><p class="section-kicker">并排看清取舍</p><h2 id="compare-title">比较适合你的方向。</h2><div id="compare-content"></div></div></dialog>
