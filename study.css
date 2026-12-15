@@ -72,3 +72,9 @@
 #cites p{margin-top:26px}
 @media(max-width:900px){.console{grid-template-columns:1fr}.inbox li{min-height:46px}.stage{padding:18px}.study-table tr>*{padding:12px}.inner-intro{padding:45px 0 32px}.block,.tint{padding:58px 0}#expert{grid-template-columns:1fr;gap:16px}}
 @media(max-width:600px){.inner-intro h1{font-size:36px}.sections{gap:10px 18px;font-size:15px}.stage{margin:0 -9px;padding:16px 12px;border-radius:20px}.switches button,.transport .button{font-size:14px;padding:9px 12px}.switches{gap:1px}.console{gap:4px;margin-top:8px}.inbox li{font-size:14px;grid-template-columns:32px 1fr 54px;padding:8px 0}.inbox small{font-size:13px}.playback{padding:18px 15px}.track-steps li{font-size:13px}.transport{gap:6px}.transport .text-link{font-size:14px}.definition{grid-template-columns:auto;gap:3px}#project-body{padding:36px 20px}.flow{display:grid;grid-template-columns:1fr 1fr}#checks label{grid-template-columns:22px 1fr;gap:6px 10px}#checks label span:last-child{grid-column:2}.reading summary{font-size:18px}.inner-intro>p,.dek{font-size:17px}.inbox h2{font-size:21px}.study-table tr>*{padding:13px 10px;font-size:15px}#frame{margin:20px 0;min-height:0}#decision{min-height:0}.between{align-items:flex-start}.lookup input{width:64%}}
+@media(prefers-reduced-motion:no-preference){
+ .track-steps li{transition:border-color .25s}
+ #frame h3,.draft{animation:arrive .28s ease-out both}
+ @keyframes arrive{from{opacity:.45;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+}
+@media(max-width:600px){#rankings .study-table td:first-child button{max-width:180px;white-space:normal;text-align:left}#rankings .study-table th:first-child{min-width:172px}#rankings .study-table td:nth-child(2){background:#f6f9fe;color:#004690}}
