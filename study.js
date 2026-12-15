@@ -85,8 +85,8 @@ function projects(flows){
   function draw(){
     const q=id('find').value.trim().toLowerCase();
     const visible=flows.map((f,j)=>[f,j]).filter(([f])=>[f.name,f.repo,f.mechanism,f.borrow,f.handoff,f.routing,f.recovery].join(' ').toLowerCase().includes(q));
-    id('rankings').innerHTML=visible.length?'<div class="table-scroll"><table class="study-table"><thead><tr><th>排名与项目</th><th>业务</th><th>协同</th><th>恢复</th><th>维护</th><th>总分</th><th>验证状态</th></tr></thead><tbody>'+
-      visible.map(([f,j])=>'<tr><td><button data-detail="'+j+'">'+(j+1)+'　'+esc(f.name)+'</button></td>'+f.scores.map(v=>'<td>'+v+'</td>').join('')+'<td><b>'+f.scores.reduce((a,b)=>a+b)+'</b></td><td>'+esc(f.status)+'</td></tr>').join('')+'</tbody></table></div>':'<p>没有匹配的项目。<button class="text-link" id="restore">显示全部</button></p>';
+    id('rankings').innerHTML=visible.length?'<div class="table-scroll"><table class="study-table"><thead><tr><th>排名与项目</th><th>总分</th><th>业务</th><th>协同</th><th>恢复</th><th>维护</th><th>验证状态</th></tr></thead><tbody>'+
+      visible.map(([f,j])=>'<tr><td><button data-detail="'+j+'">'+(j+1)+'　'+esc(f.name)+'</button></td><td><b>'+f.scores.reduce((a,b)=>a+b)+'</b></td>'+f.scores.map(v=>'<td>'+v+'</td>').join('')+'<td>'+esc(f.status)+'</td></tr>').join('')+'</tbody></table></div>':'<p>没有匹配的项目。<button class="text-link" id="restore">显示全部</button></p>';
     if(id('restore'))id('restore').onclick=()=>{id('find').value='';draw();id('find').focus()};
     all('[data-detail]').forEach(b=>b.onclick=()=>detail(flows[Number(b.dataset.detail)]));
   }

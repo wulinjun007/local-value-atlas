@@ -38,7 +38,7 @@
 <div class="playback"><ol class="track-steps" aria-label="处理进度"></ol><section aria-live="polite" id="frame"></section>
 <div class="transport"><button class="button secondary" id="back">上一步</button><button class="button primary" id="next">下一步</button><button class="text-link" id="play">连续播放</button></div></div>
 </div></div>
-<div class="between"><p class="note">浏览器演练 · 手动切换分支，不产生外部请求。每一步都保留原编号。</p><a href="./lab/sample.json" download>下载样本 JSON</a></div>
+<div class="between"><p class="note">浏览器演练 · 切换分支不调用模型。每一步都保留原编号。</p><a href="./lab/sample.json" download>下载样本 JSON</a></div>
 </section>
 <section id="results" class="wrap block">
 <h2>看清哪里出过错。</h2>
@@ -54,7 +54,7 @@
 </section>
 <section class="tint" id="rank"><div class="wrap">
 <h2>哪套工作流值得借用？</h2>
-<p class="dek">先看任务停下后，谁拿得到上一步的结果。点一个项目，查看模型位置、交接办法、恢复条件和试跑指令。</p>
+<p class="dek">先看任务停下后，谁拿得到上一步的结果。点项目名查看机制图、界面出处和试跑指令。窄屏可左右滑动查看分项。</p>
 <div class="between"><label class="lookup">筛选项目 <input id="find" type="search" placeholder="名称或能力，如审批"></label><a href="https://github.com/wulinjun007/local-value-atlas/blob/main/research/flow-search.md">检索与评分说明 ↗</a></div>
 <div id="rankings"></div>
 <p class="note">按业务适配 40、本地与远程协同 30、追踪恢复 20、维护许可 10 计分。分数是针对本题的判断，Star 只用于打破同分。仓库核验版本和试装包版本分别记录。</p>

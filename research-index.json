@@ -4,7 +4,7 @@
     {
       "id": "home-service",
       "audience": "local",
-      "title": "把漏掉的咨询，变成完成的订单。",
+      "title": "上门清洗，谁来确认档期？",
       "industry": "家政 · 清洗 · 维修",
       "summary": "为已有咨询的服务团队，整理报价条件、预约、分区排班与完工回访。",
       "payer": "已有师傅、口碑和咨询的经营者",
@@ -41,7 +41,7 @@
     {
       "id": "repeat-visits",
       "audience": "local",
-      "title": "让老客，在合适的时候回来。",
+      "title": "保养到期，老客愿意再约吗？",
       "industry": "汽修保养 · 美发美甲 · 洗护",
       "summary": "把授权服务记录变成合理的到期提醒、预约确认和售后跟进。",
       "payer": "有真实老客与闲置时段的门店",
@@ -78,7 +78,7 @@
     {
       "id": "planned-meals",
       "audience": "local",
-      "title": "为闲置时段，找到计划性订单。",
+      "title": "午市之外能接团餐吗？",
       "industry": "餐饮 · 团餐 · 会议餐",
       "summary": "做清楚菜单、人数、配送、价格和产能条件，跟进附近企业的真实需求。",
       "payer": "厨房有余量、履约稳定的餐饮经营者",
@@ -115,7 +115,7 @@
     {
       "id": "food-margin",
       "audience": "local",
-      "title": "订单忙起来，也要留下利润。",
+      "title": "外卖卖得多，钱剩下多少？",
       "industry": "餐饮 · 外卖经营",
       "summary": "核对单品成本、折扣和结算，选择一个套餐做小范围收益试验。",
       "payer": "已有稳定订单、愿意提供结算数据的店主",
@@ -151,7 +151,7 @@
     {
       "id": "quote-followup",
       "audience": "business",
-      "title": "从反复询价，到准确报价。",
+      "title": "报价单里缺了哪个规格？",
       "industry": "五金 · 建材 · 汽配 · 小工厂",
       "summary": "从一个产品线开始，把规格、询价、审批和下一次跟进连起来。",
       "payer": "反复报价、规格多且有真实询单的企业",
@@ -189,7 +189,7 @@
     {
       "id": "project-sales",
       "audience": "business",
-      "title": "让有效咨询，有人一直跟进。",
+      "title": "客户量完房，下一步谁跟？",
       "industry": "装修 · 门窗 · 定制",
       "summary": "整理真实案例与客户需求，把咨询、勘测、报价和签单分阶段推进。",
       "payer": "有询单和交付能力的项目型企业",
@@ -226,7 +226,7 @@
     {
       "id": "inventory-cash",
       "audience": "business",
-      "title": "少一次错发，少一笔积压。",
+      "title": "错发货和积压怎么查？",
       "industry": "批发 · 仓储 · 经销",
       "summary": "规范SKU、核对订单与退货，整理应收账龄和可处理异常。",
       "payer": "已有订单且资料混乱的批发经营者",
@@ -262,7 +262,7 @@
     {
       "id": "creative-studio",
       "audience": "business",
-      "title": "把重复制作，变成稳定交付。",
+      "title": "送印之前，谁来核对终稿？",
       "industry": "广告 · 印刷 · 设计工作室",
       "summary": "规范资料收集、模板、人工校对和版本管理，减少返工与遗漏。",
       "payer": "有固定客户和重复订单的工作室",
@@ -299,7 +299,7 @@
     {
       "id": "skilled-person",
       "audience": "individual",
-      "title": "让一门真手艺，更容易被选择。",
+      "title": "手艺好，怎么接到第一单？",
       "industry": "维修 · 清洗 · 摄影 · 美发",
       "summary": "把已有技能整理成真实作品、明确服务、可预约时间和售后安排。",
       "payer": "实际消费者或采购服务的企业",
@@ -335,7 +335,7 @@
     {
       "id": "digital-freelance",
       "audience": "individual",
-      "title": "把会做的事，交付给真实买方。",
+      "title": "给本地企业做一份产品目录",
       "industry": "设计 · 剪辑 · 排版 · 表格",
       "summary": "向本地企业交付目录、销售材料、报价模板或视频后期。",
       "payer": "门店、批发商、工厂及广告工作室",
@@ -372,7 +372,7 @@
     {
       "id": "data-assistant",
       "audience": "individual",
-      "title": "把细心，变成可检查的工作。",
+      "title": "把错漏的商品资料找出来",
       "industry": "资料助理 · SKU · 订单台账",
       "summary": "从参数录入、图片归档、经批准的报价草稿等有限任务开始。",
       "payer": "确有资料与订单工作量的企业",
@@ -409,7 +409,7 @@
     {
       "id": "field-assistant",
       "audience": "individual",
-      "title": "把现场执行，接上经营流程。",
+      "title": "替门店跑一趟，交付什么？",
       "industry": "拍摄采集 · 预约 · 售后",
       "summary": "为一家门店完成真实资料更新、预约确认和回访记录。",
       "payer": "有明确工作量的门店或小企业",
@@ -446,7 +446,7 @@
     {
       "id": "employment-first",
       "audience": "individual",
-      "title": "先获得真实工作，再积累能力。",
+      "title": "先核岗位，再选培训",
       "industry": "待业 · 技能与岗位对接",
       "summary": "核实适合的岗位、工作条件和公共培训，让学习与真实工作相连。",
       "payer": "用工企业支付工资，或消费者为完成服务付款",
