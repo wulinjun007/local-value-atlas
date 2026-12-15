@@ -1,0 +1,2249 @@
+{
+  "incomplete": false,
+  "list": [
+    {
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "repo": "affaan-m/ECC",
+      "stars": 322073,
+      "url": "https://github.com/affaan-m/ECC"
+    },
+    {
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "repo": "deepseek-ai/deepseek-harness",
+      "stars": 294245,
+      "url": "https://github.com/deepseek-ai/deepseek-harness"
+    },
+    {
+      "description": "The agent that grows with you",
+      "repo": "NousResearch/hermes-agent",
+      "stars": 271329,
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "repo": "firecrawl/firecrawl",
+      "stars": 219888,
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "repo": "DietrichGebert/ponytail",
+      "stars": 211094,
+      "url": "https://github.com/DietrichGebert/ponytail"
+    },
+    {
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "repo": "Significant-Gravitas/AutoGPT",
+      "stars": 188483,
+      "url": "https://github.com/Significant-Gravitas/AutoGPT"
+    },
+    {
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "repo": "stablyai/orca",
+      "stars": 178567,
+      "url": "https://github.com/stablyai/orca"
+    },
+    {
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "repo": "Graphify-Labs/graphify",
+      "stars": 160391,
+      "url": "https://github.com/Graphify-Labs/graphify"
+    },
+    {
+      "description": "The agent engineering platform.",
+      "repo": "langchain-ai/langchain",
+      "stars": 150727,
+      "url": "https://github.com/langchain-ai/langchain"
+    },
+    {
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "repo": "garrytan/gstack",
+      "stars": 143825,
+      "url": "https://github.com/garrytan/gstack"
+    },
+    {
+      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "repo": "Leonxlnx/taste-skill",
+      "stars": 128823,
+      "url": "https://github.com/Leonxlnx/taste-skill"
+    },
+    {
+      "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+      "repo": "browser-use/browser-use",
+      "stars": 123344,
+      "url": "https://github.com/browser-use/browser-use"
+    },
+    {
+      "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+      "repo": "thedotmack/claude-mem",
+      "stars": 122745,
+      "url": "https://github.com/thedotmack/claude-mem"
+    },
+    {
+      "description": "The open-source app everyone uses to manage agents at work",
+      "repo": "paperclipai/paperclip",
+      "stars": 121412,
+      "url": "https://github.com/paperclipai/paperclip"
+    },
+    {
+      "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+      "repo": "google-gemini/gemini-cli",
+      "stars": 109930,
+      "url": "https://github.com/google-gemini/gemini-cli"
+    },
+    {
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "repo": "tt-a1i/archify",
+      "stars": 109234,
+      "url": "https://github.com/tt-a1i/archify"
+    },
+    {
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "repo": "heygen-com/hyperframes",
+      "stars": 100919,
+      "url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "stars": 97829,
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model"
+    },
+    {
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "repo": "infiniflow/ragflow",
+      "stars": 95489,
+      "url": "https://github.com/infiniflow/ragflow"
+    },
+    {
+      "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+      "repo": "cheaper-inference/OmniRoute",
+      "stars": 93790,
+      "url": "https://github.com/cheaper-inference/OmniRoute"
+    }
+  ],
+  "total": 488631,
+  "date": "2026-12-13",
+  "timezone": "Asia/Shanghai",
+  "query": "topic:ai-agents archived:false fork:false",
+  "sort": "stars desc",
+  "per_page": 20,
+  "originalSearch": "https://github.com/search?q=topic%3Aai-agents+archived%3Afalse+fork%3Afalse&type=repositories&s=stars&o=desc",
+  "applicability": [
+    {
+      "repo": "affaan-m/ECC",
+      "note": "借鉴任务规范和复测记录，作为研发工具。没有这里的询单业务标签。"
+    },
+    {
+      "repo": "deepseek-ai/deepseek-harness",
+      "note": "参考插件接口，将分类、拟稿拆开。需要另定业务字段与审核人。"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "note": "可用于长期助手的上下文管理。长期记忆不直接充当订单台账。"
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "note": "适合整理公开服务说明。处理六条既有咨询无需抓取网页。"
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "note": "借鉴克制实现范围的原则。优先用表格验证漏单。"
+    },
+    {
+      "repo": "Significant-Gravitas/AutoGPT",
+      "note": "可视化编排的备选。要另核特定版本的恢复、成本和授权。"
+    },
+    {
+      "repo": "stablyai/orca",
+      "note": "用于观察多个客户端的执行分工。接单审批仍需专门状态。"
+    },
+    {
+      "repo": "Graphify-Labs/graphify",
+      "note": "可查报价说明之间的关系。这批固定记录无需知识图谱。"
+    },
+    {
+      "repo": "langchain-ai/langchain",
+      "note": "模型与工具接口是候选。业务表单列出同生态的 LangGraph 以突出中断与恢复。"
+    },
+    {
+      "repo": "garrytan/gstack",
+      "note": "适合对实现和验收做交叉检查。接单审批要由门店负责。"
+    },
+    {
+      "repo": "Leonxlnx/taste-skill",
+      "note": "用于网页设计和窄屏检查。未承担业务分流。"
+    },
+    {
+      "repo": "browser-use/browser-use",
+      "note": "可用于自有演练页回归。真实顾客系统不在试验范围。"
+    },
+    {
+      "repo": "thedotmack/claude-mem",
+      "note": "可借鉴跨会话保留上下文。顾客资料不应随意进入持久记忆。"
+    },
+    {
+      "repo": "paperclipai/paperclip",
+      "note": "适合参考任务归属与团队分工。需要独立验证每条询单的恢复语义。"
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "note": "可作终端模型入口。单个命令行客户端不能单独覆盖整条审批链。"
+    },
+    {
+      "repo": "tt-a1i/archify",
+      "note": "适合把流程和失败分支画清楚。图示不能替代运行记录。"
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "note": "可生成操作说明视频。视频只说明演示过程。"
+    },
+    {
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "note": "模型入口备选。服务来源、可用额度和数据边界待核，未采用。"
+    },
+    {
+      "repo": "infiniflow/ragflow",
+      "note": "可在服务范围很复杂时检索门店手册。六条样例没有检索需求。"
+    },
+    {
+      "repo": "cheaper-inference/OmniRoute",
+      "note": "可借鉴模型路由与回退。仍需自己处理订单去重和审批。"
+    }
+  ],
+  "recheck": {
+    "date": "2026-12-16",
+    "timezone": "Asia/Shanghai",
+    "description": "按仓库全名不分大小写合并。Stars 只用于建立观察池或打破原榜同分。此处复查结果不重排 12 月 13 日的业务评分。",
+    "searches": [
+      {
+        "type": "repositories",
+        "q": "topic:ai-agents archived:false fork:false",
+        "incomplete": false,
+        "list": [
+          {
+            "repo": "affaan-m/ECC",
+            "stars": 323292
+          },
+          {
+            "repo": "deepseek-ai/deepseek-harness",
+            "stars": 295502
+          },
+          {
+            "repo": "NousResearch/hermes-agent",
+            "stars": 272794
+          },
+          {
+            "repo": "firecrawl/firecrawl",
+            "stars": 220650
+          },
+          {
+            "repo": "DietrichGebert/ponytail",
+            "stars": 213713
+          },
+          {
+            "repo": "Significant-Gravitas/AutoGPT",
+            "stars": 188525
+          },
+          {
+            "repo": "stablyai/orca",
+            "stars": 185430
+          },
+          {
+            "repo": "Graphify-Labs/graphify",
+            "stars": 161268
+          },
+          {
+            "repo": "langchain-ai/langchain",
+            "stars": 150821
+          },
+          {
+            "repo": "garrytan/gstack",
+            "stars": 144150
+          },
+          {
+            "repo": "Leonxlnx/taste-skill",
+            "stars": 129565
+          },
+          {
+            "repo": "browser-use/browser-use",
+            "stars": 123574
+          },
+          {
+            "repo": "thedotmack/claude-mem",
+            "stars": 123002
+          },
+          {
+            "repo": "paperclipai/paperclip",
+            "stars": 122104
+          },
+          {
+            "repo": "tt-a1i/archify",
+            "stars": 110777
+          },
+          {
+            "repo": "google-gemini/gemini-cli",
+            "stars": 109996
+          },
+          {
+            "repo": "heygen-com/hyperframes",
+            "stars": 106217
+          },
+          {
+            "repo": "Ebony-Vinyl/dsh-our-free-model",
+            "stars": 98667
+          },
+          {
+            "repo": "infiniflow/ragflow",
+            "stars": 95562
+          },
+          {
+            "repo": "cheaper-inference/OmniRoute",
+            "stars": 94238
+          }
+        ],
+        "total": 507912,
+        "rank": "stars-desc",
+        "per_page": 20
+      },
+      {
+        "type": "repositories",
+        "q": "topic:workflow-automation archived:false fork:false",
+        "incomplete": false,
+        "list": [
+          {
+            "repo": "n8n-io/n8n",
+            "stars": 214238
+          },
+          {
+            "repo": "Significant-Gravitas/AutoGPT",
+            "stars": 188525
+          },
+          {
+            "repo": "harry0703/MoneyPrinterTurbo",
+            "stars": 149270
+          },
+          {
+            "repo": "paperclipai/paperclip",
+            "stars": 122104
+          },
+          {
+            "repo": "ComposioHQ/awesome-claude-skills",
+            "stars": 81695
+          },
+          {
+            "repo": "HKUDS/nanobot",
+            "stars": 50776
+          },
+          {
+            "repo": "ToolJet/ToolJet",
+            "stars": 41383
+          },
+          {
+            "repo": "freestylefly/awesome-gpt-image-2",
+            "stars": 36692
+          },
+          {
+            "repo": "simstudioai/sim",
+            "stars": 30317
+          },
+          {
+            "repo": "Budibase/budibase",
+            "stars": 28472
+          },
+          {
+            "repo": "enescingoz/awesome-n8n-templates",
+            "stars": 26837
+          },
+          {
+            "repo": "activepieces/activepieces",
+            "stars": 26117
+          },
+          {
+            "repo": "nocobase/nocobase",
+            "stars": 25286
+          },
+          {
+            "repo": "temporalio/temporal",
+            "stars": 25086
+          },
+          {
+            "repo": "HBAI-Ltd/Toonflow-app",
+            "stars": 24547
+          },
+          {
+            "repo": "cft0808/edict",
+            "stars": 17166
+          },
+          {
+            "repo": "triggerdotdev/trigger.dev",
+            "stars": 16954
+          },
+          {
+            "repo": "dagster-io/dagster",
+            "stars": 16552
+          },
+          {
+            "repo": "alicevision/Meshroom",
+            "stars": 13173
+          },
+          {
+            "repo": "keephq/keep",
+            "stars": 12619
+          }
+        ],
+        "total": 11883,
+        "rank": "stars-desc",
+        "per_page": 20
+      },
+      {
+        "type": "repositories",
+        "q": "topic:crm archived:false fork:false",
+        "incomplete": false,
+        "list": [
+          {
+            "repo": "twentyhq/twenty",
+            "stars": 62289
+          },
+          {
+            "repo": "frappe/erpnext",
+            "stars": 42189
+          },
+          {
+            "repo": "hcengineering/platform",
+            "stars": 28341
+          },
+          {
+            "repo": "monicahq/monica",
+            "stars": 26071
+          },
+          {
+            "repo": "nocobase/nocobase",
+            "stars": 25286
+          },
+          {
+            "repo": "krayin/laravel-crm",
+            "stars": 24352
+          },
+          {
+            "repo": "aureuserp/aureuserp",
+            "stars": 12451
+          },
+          {
+            "repo": "akaunting/akaunting",
+            "stars": 10383
+          },
+          {
+            "repo": "idurar/idurar-erp-crm",
+            "stars": 9002
+          },
+          {
+            "repo": "ever-co/gauzy",
+            "stars": 8952
+          },
+          {
+            "repo": "Dolibarr/dolibarr",
+            "stars": 7974
+          },
+          {
+            "repo": "macro-inc/macro",
+            "stars": 7027
+          },
+          {
+            "repo": "openblocks-dev/openblocks",
+            "stars": 6245
+          },
+          {
+            "repo": "SuiteCRM/SuiteCRM",
+            "stars": 5919
+          },
+          {
+            "repo": "melgarafael/DeskcommCRM",
+            "stars": 5753
+          },
+          {
+            "repo": "ArnasDon/wacrm",
+            "stars": 4814
+          },
+          {
+            "repo": "Volmarg/personal-management-system",
+            "stars": 4207
+          },
+          {
+            "repo": "frappe/crm",
+            "stars": 4132
+          },
+          {
+            "repo": "espocrm/espocrm",
+            "stars": 3729
+          },
+          {
+            "repo": "InvoicePlane/InvoicePlane",
+            "stars": 3322
+          }
+        ],
+        "total": 10072,
+        "rank": "stars-desc",
+        "per_page": 20
+      },
+      {
+        "type": "repositories",
+        "q": "\"customer support\" \"approval\" \"agent\" in:readme archived:false fork:false",
+        "incomplete": false,
+        "list": [
+          {
+            "repo": "awesome-selfhosted/awesome-selfhosted",
+            "stars": 346478
+          },
+          {
+            "repo": "msitarzewski/agency-agents",
+            "stars": 175707
+          },
+          {
+            "repo": "ripienaar/free-for-dev",
+            "stars": 145606
+          },
+          {
+            "repo": "paperclipai/paperclip",
+            "stars": 122104
+          },
+          {
+            "repo": "open-guides/og-aws",
+            "stars": 36452
+          },
+          {
+            "repo": "e2b-dev/awesome-ai-agents",
+            "stars": 31333
+          },
+          {
+            "repo": "enescingoz/awesome-n8n-templates",
+            "stars": 26837
+          },
+          {
+            "repo": "NirDiamant/GenAI_Agents",
+            "stars": 25272
+          },
+          {
+            "repo": "cursor/plugins",
+            "stars": 25218
+          },
+          {
+            "repo": "pydantic/pydantic-ai",
+            "stars": 21713
+          },
+          {
+            "repo": "composio-community/awesome-codex-skills",
+            "stars": 17599
+          },
+          {
+            "repo": "Arindam200/awesome-ai-apps",
+            "stars": 17320
+          },
+          {
+            "repo": "MervinPraison/PraisonAI",
+            "stars": 10490
+          },
+          {
+            "repo": "PatrickJS/awesome-angular",
+            "stars": 10100
+          },
+          {
+            "repo": "marcelscruz/public-apis",
+            "stars": 9843
+          },
+          {
+            "repo": "ai-boost/awesome-prompts",
+            "stars": 9468
+          },
+          {
+            "repo": "trungdq88/Awesome-Black-Friday-Cyber-Monday",
+            "stars": 7716
+          },
+          {
+            "repo": "ikaijua/Awesome-AITools",
+            "stars": 6440
+          },
+          {
+            "repo": "ebertti/awesome-telegram",
+            "stars": 6347
+          },
+          {
+            "repo": "bladejava/blade",
+            "stars": 5868
+          }
+        ],
+        "total": 13610,
+        "rank": "stars-desc",
+        "per_page": 20
+      },
+      {
+        "type": "repositories",
+        "q": "\"客服\" \"工单\" \"转人工\" in:readme archived:false fork:false",
+        "incomplete": false,
+        "list": [
+          {
+            "repo": "liujh0729-jpg/AI-enterprise-OEM",
+            "stars": 538
+          },
+          {
+            "repo": "sit-in/awesome-grokbot-playbooks",
+            "stars": 523
+          },
+          {
+            "repo": "yuntuCTO/yuntu-wechat-ipad",
+            "stars": 471
+          },
+          {
+            "repo": "HuaiNan54321/ecom-service-agent",
+            "stars": 342
+          },
+          {
+            "repo": "ninetyhe-90/ai-engineering-interview-questions-company-wise-zh-cn",
+            "stars": 330
+          },
+          {
+            "repo": "xiaofang142/hivemtk",
+            "stars": 265
+          },
+          {
+            "repo": "liulangjietou/customer_work",
+            "stars": 181
+          },
+          {
+            "repo": "RapidAI/MaClaw",
+            "stars": 160
+          },
+          {
+            "repo": "Promethe-us/awesome-jev",
+            "stars": 144
+          },
+          {
+            "repo": "oujingzhou/agent-interview-questions",
+            "stars": 133
+          },
+          {
+            "repo": "gouchengyujibei-alt/E-commerce-After-sales-Agent-LangGraph-HITL-Writes-Eval-Loop",
+            "stars": 119
+          },
+          {
+            "repo": "Meiqia/MeiqiaSDK-iOS",
+            "stars": 114
+          },
+          {
+            "repo": "yanqiangmiffy/chinese-decision",
+            "stars": 103
+          },
+          {
+            "repo": "Ethen-Chuan/evalpilot-support",
+            "stars": 100
+          },
+          {
+            "repo": "chu-uu/AgentDesk",
+            "stars": 69
+          },
+          {
+            "repo": "925June/NavPark",
+            "stars": 66
+          },
+          {
+            "repo": "udesk/UdeskSDK-Android",
+            "stars": 58
+          },
+          {
+            "repo": "NovaWorks/zcard-next",
+            "stars": 58
+          },
+          {
+            "repo": "udesk/UdeskSDK-iOS",
+            "stars": 56
+          },
+          {
+            "repo": "liangdabiao/SKILL-kefu",
+            "stars": 45
+          }
+        ],
+        "total": 1709,
+        "rank": "stars-desc",
+        "per_page": 20
+      },
+      {
+        "type": "repositories",
+        "q": "\"线索\" \"审批\" \"跟进\" in:readme archived:false fork:false",
+        "incomplete": false,
+        "list": [
+          {
+            "repo": "1c7/chinese-independent-developer",
+            "stars": 62735
+          },
+          {
+            "repo": "yzfly/Awesome-MCP-ZH",
+            "stars": 7919
+          },
+          {
+            "repo": "zoujingli/ThinkAdmin",
+            "stars": 2265
+          },
+          {
+            "repo": "guchengwuyue/yshop-oa-crm",
+            "stars": 1891
+          },
+          {
+            "repo": "wikieden/Freedom-To-Chatgpt-Claude-Agent",
+            "stars": 1423
+          },
+          {
+            "repo": "yuqing2026/ruoyi-office",
+            "stars": 549
+          },
+          {
+            "repo": "liujh0729-jpg/AI-enterprise-OEM",
+            "stars": 538
+          },
+          {
+            "repo": "lenve/tienchin",
+            "stars": 445
+          },
+          {
+            "repo": "open-city-ai/haidian",
+            "stars": 418
+          },
+          {
+            "repo": "UnderleveledBuilder/awesome-social-media-skills",
+            "stars": 415
+          },
+          {
+            "repo": "redragon1985/redragon-erp",
+            "stars": 372
+          },
+          {
+            "repo": "huangguojia/GoodJob",
+            "stars": 346
+          },
+          {
+            "repo": "MichengAI/dsh-agency-agents",
+            "stars": 313
+          },
+          {
+            "repo": "cyberdaddyleo/agent-display",
+            "stars": 277
+          },
+          {
+            "repo": "ztianming/xuexi.cn",
+            "stars": 239
+          },
+          {
+            "repo": "jaxxchen003/muse-use-cases",
+            "stars": 230
+          },
+          {
+            "repo": "aronhy/tiktok-agent-skills",
+            "stars": 206
+          },
+          {
+            "repo": "MrXujiang/NO-CRM",
+            "stars": 160
+          },
+          {
+            "repo": "dbpz2hrrcc-glitch/awesome-lingguang-prompts",
+            "stars": 144
+          },
+          {
+            "repo": "qizhitang/xiaozhi-skills",
+            "stars": 135
+          }
+        ],
+        "total": 713,
+        "rank": "stars-desc",
+        "per_page": 20
+      },
+      {
+        "type": "repositories",
+        "q": "\"agent\" \"ollama\" \"resume\" \"approval\" in:readme archived:false fork:false",
+        "incomplete": false,
+        "list": [
+          {
+            "repo": "awesome-selfhosted/awesome-selfhosted",
+            "stars": 346478
+          },
+          {
+            "repo": "avelino/awesome-go",
+            "stars": 199734
+          },
+          {
+            "repo": "jaywcjlove/awesome-mac",
+            "stars": 121028
+          },
+          {
+            "repo": "punkpeye/awesome-mcp-servers",
+            "stars": 99205
+          },
+          {
+            "repo": "career-ops-hq/career-ops",
+            "stars": 88700
+          },
+          {
+            "repo": "OpenMontageInc/OpenMontage",
+            "stars": 88482
+          },
+          {
+            "repo": "shanraisshan/claude-code-best-practice",
+            "stars": 70088
+          },
+          {
+            "repo": "BerriAI/litellm",
+            "stars": 65078
+          },
+          {
+            "repo": "rust-unofficial/awesome-rust",
+            "stars": 61468
+          },
+          {
+            "repo": "aaif-goose/goose",
+            "stars": 57711
+          },
+          {
+            "repo": "serhii-londar/open-source-mac-os-apps",
+            "stars": 52354
+          },
+          {
+            "repo": "LibreChat-AI/LibreChat",
+            "stars": 48246
+          },
+          {
+            "repo": "tinyhumansai/openhuman",
+            "stars": 43181
+          },
+          {
+            "repo": "BaaRai/ARTEX",
+            "stars": 42527
+          },
+          {
+            "repo": "HKUDS/Vibe-Trading",
+            "stars": 40094
+          },
+          {
+            "repo": "Tencent/WeKnora",
+            "stars": 39524
+          },
+          {
+            "repo": "agentscope-ai/QwenPaw",
+            "stars": 38395
+          },
+          {
+            "repo": "zeroclaw-labs/zeroclaw",
+            "stars": 33786
+          },
+          {
+            "repo": "conductor-oss/conductor",
+            "stars": 32589
+          },
+          {
+            "repo": "QwenLM/qwen-code",
+            "stars": 31397
+          }
+        ],
+        "total": 21131,
+        "rank": "stars-desc",
+        "per_page": 20
+      },
+      {
+        "type": "repositories",
+        "q": "topic:multi-agent archived:false fork:false",
+        "incomplete": false,
+        "list": [
+          {
+            "repo": "paperclipai/paperclip",
+            "stars": 122104
+          },
+          {
+            "repo": "bytedance/deer-flow",
+            "stars": 86491
+          },
+          {
+            "repo": "ruvnet/ruflo",
+            "stars": 84400
+          },
+          {
+            "repo": "FoundationAgents/MetaGPT",
+            "stars": 71755
+          },
+          {
+            "repo": "bojieli/ai-agent-book",
+            "stars": 61542
+          },
+          {
+            "repo": "HKUDS/nanobot",
+            "stars": 50776
+          },
+          {
+            "repo": "zhayujie/CowAgent",
+            "stars": 48351
+          },
+          {
+            "repo": "LibreChat-AI/LibreChat",
+            "stars": 48246
+          },
+          {
+            "repo": "wshobson/agents",
+            "stars": 43603
+          },
+          {
+            "repo": "codewhale-hq/Codewhale",
+            "stars": 41262
+          },
+          {
+            "repo": "HKUDS/Vibe-Trading",
+            "stars": 40094
+          },
+          {
+            "repo": "agentscope-ai/agentscope",
+            "stars": 37591
+          },
+          {
+            "repo": "google/elephant-goldfish-model",
+            "stars": 27257
+          },
+          {
+            "repo": "deepset-ai/haystack",
+            "stars": 27242
+          },
+          {
+            "repo": "nocobase/nocobase",
+            "stars": 25286
+          },
+          {
+            "repo": "NirDiamant/GenAI_Agents",
+            "stars": 25272
+          },
+          {
+            "repo": "jnMetaCode/agency-agents-zh",
+            "stars": 22748
+          },
+          {
+            "repo": "google/adk-python",
+            "stars": 22668
+          },
+          {
+            "repo": "kortix-ai/CompanyOS",
+            "stars": 20923
+          },
+          {
+            "repo": "cft0808/edict",
+            "stars": 17166
+          }
+        ],
+        "total": 28086,
+        "rank": "stars-desc",
+        "per_page": 20
+      },
+      {
+        "type": "code",
+        "q": "repo:langchain-ai/langgraph \"interrupt\" path:libs/langgraph/langgraph",
+        "incomplete": false,
+        "list": [
+          {
+            "path": "libs/langgraph/langgraph/errors.py",
+            "repo": "langchain-ai/langgraph",
+            "url": "https://github.com/langchain-ai/langgraph/blob/c129de8fb64a6020ee5b52fd30d308a433089e1e/libs/langgraph/langgraph/errors.py"
+          },
+          {
+            "path": "libs/langgraph/langgraph/constants.py",
+            "repo": "langchain-ai/langgraph",
+            "url": "https://github.com/langchain-ai/langgraph/blob/c129de8fb64a6020ee5b52fd30d308a433089e1e/libs/langgraph/langgraph/constants.py"
+          },
+          {
+            "path": "libs/langgraph/langgraph/callbacks.py",
+            "repo": "langchain-ai/langgraph",
+            "url": "https://github.com/langchain-ai/langgraph/blob/c129de8fb64a6020ee5b52fd30d308a433089e1e/libs/langgraph/langgraph/callbacks.py"
+          },
+          {
+            "path": "libs/langgraph/langgraph/pregel/debug.py",
+            "repo": "langchain-ai/langgraph",
+            "url": "https://github.com/langchain-ai/langgraph/blob/c129de8fb64a6020ee5b52fd30d308a433089e1e/libs/langgraph/langgraph/pregel/debug.py"
+          },
+          {
+            "path": "libs/langgraph/langgraph/pregel/_draw.py",
+            "repo": "langchain-ai/langgraph",
+            "url": "https://github.com/langchain-ai/langgraph/blob/c129de8fb64a6020ee5b52fd30d308a433089e1e/libs/langgraph/langgraph/pregel/_draw.py"
+          }
+        ],
+        "total": 29,
+        "rank": "best-match",
+        "per_page": 5
+      },
+      {
+        "type": "code",
+        "q": "repo:agno-agi/agno \"requires_confirmation\" language:python",
+        "incomplete": false,
+        "list": [
+          {
+            "path": "libs/agno/agno/tools/shell.py",
+            "repo": "agno-agi/agno",
+            "url": "https://github.com/agno-agi/agno/blob/106219204a35f4e77fb1e6ac60fbf9e5083aa43a/libs/agno/agno/tools/shell.py"
+          },
+          {
+            "path": "libs/agno/agno/utils/response.py",
+            "repo": "agno-agi/agno",
+            "url": "https://github.com/agno-agi/agno/blob/106219204a35f4e77fb1e6ac60fbf9e5083aa43a/libs/agno/agno/utils/response.py"
+          },
+          {
+            "path": "cookbook/91_tools/shell_tools.py",
+            "repo": "agno-agi/agno",
+            "url": "https://github.com/agno-agi/agno/blob/106219204a35f4e77fb1e6ac60fbf9e5083aa43a/cookbook/91_tools/shell_tools.py"
+          },
+          {
+            "path": "libs/agno/agno/tools/decorator.py",
+            "repo": "agno-agi/agno",
+            "url": "https://github.com/agno-agi/agno/blob/106219204a35f4e77fb1e6ac60fbf9e5083aa43a/libs/agno/agno/tools/decorator.py"
+          },
+          {
+            "path": "libs/agno/agno/approval/decorator.py",
+            "repo": "agno-agi/agno",
+            "url": "https://github.com/agno-agi/agno/blob/106219204a35f4e77fb1e6ac60fbf9e5083aa43a/libs/agno/agno/approval/decorator.py"
+          }
+        ],
+        "total": 230,
+        "rank": "best-match",
+        "per_page": 5
+      },
+      {
+        "type": "code",
+        "q": "repo:pydantic/pydantic-ai \"DeferredToolRequests\" language:python",
+        "incomplete": false,
+        "list": [
+          {
+            "path": "pydantic_ai_slim/pydantic_ai/_deferred.py",
+            "repo": "pydantic/pydantic-ai",
+            "url": "https://github.com/pydantic/pydantic-ai/blob/e0382e969ae9f0348034649a593933cc6d67075f/pydantic_ai_slim/pydantic_ai/_deferred.py"
+          },
+          {
+            "path": "pydantic_ai_slim/pydantic_ai/conversation.py",
+            "repo": "pydantic/pydantic-ai",
+            "url": "https://github.com/pydantic/pydantic-ai/blob/e0382e969ae9f0348034649a593933cc6d67075f/pydantic_ai_slim/pydantic_ai/conversation.py"
+          },
+          {
+            "path": "examples/pydantic_ai_examples/ag_ui/api/tool_approval.py",
+            "repo": "pydantic/pydantic-ai",
+            "url": "https://github.com/pydantic/pydantic-ai/blob/e0382e969ae9f0348034649a593933cc6d67075f/examples/pydantic_ai_examples/ag_ui/api/tool_approval.py"
+          },
+          {
+            "path": "src/pydantic_ai_pax/pydantic_ai_pax/runtime/pending_deferred.py",
+            "repo": "pydantic/pydantic-ai",
+            "url": "https://github.com/pydantic/pydantic-ai/blob/e0382e969ae9f0348034649a593933cc6d67075f/src/pydantic_ai_pax/pydantic_ai_pax/runtime/pending_deferred.py"
+          },
+          {
+            "path": "pydantic_ai_slim/pydantic_ai/__init__.py",
+            "repo": "pydantic/pydantic-ai",
+            "url": "https://github.com/pydantic/pydantic-ai/blob/e0382e969ae9f0348034649a593933cc6d67075f/pydantic_ai_slim/pydantic_ai/__init__.py"
+          }
+        ],
+        "total": 181,
+        "rank": "best-match",
+        "per_page": 5
+      },
+      {
+        "type": "code",
+        "q": "repo:langbot-app/LangBot \"转人工\"",
+        "incomplete": false,
+        "list": [
+          {
+            "path": "plugins/misc/HandoffBridge/readme/README_zh_Hans.md",
+            "repo": "langbot-app/LangBot",
+            "url": "https://github.com/langbot-app/LangBot/blob/10b378663d4ecb54c536a24487e84dcfb31a21b8/plugins/misc/HandoffBridge/readme/README_zh_Hans.md"
+          },
+          {
+            "path": "plugins/misc/HandoffBridge/README.md",
+            "repo": "langbot-app/LangBot",
+            "url": "https://github.com/langbot-app/LangBot/blob/10b378663d4ecb54c536a24487e84dcfb31a21b8/plugins/misc/HandoffBridge/README.md"
+          },
+          {
+            "path": "plugins/misc/HandoffBridge/manifest.yaml",
+            "repo": "langbot-app/LangBot",
+            "url": "https://github.com/langbot-app/LangBot/blob/10b378663d4ecb54c536a24487e84dcfb31a21b8/plugins/misc/HandoffBridge/manifest.yaml"
+          },
+          {
+            "path": "plugins/misc/HandoffBridge/components/event_listener/handoff.yaml",
+            "repo": "langbot-app/LangBot",
+            "url": "https://github.com/langbot-app/LangBot/blob/10b378663d4ecb54c536a24487e84dcfb31a21b8/plugins/misc/HandoffBridge/components/event_listener/handoff.yaml"
+          },
+          {
+            "path": "plugins/misc/HandoffBridge/components/runner/staff_reply.yaml",
+            "repo": "langbot-app/LangBot",
+            "url": "https://github.com/langbot-app/LangBot/blob/10b378663d4ecb54c536a24487e84dcfb31a21b8/plugins/misc/HandoffBridge/components/runner/staff_reply.yaml"
+          }
+        ],
+        "total": 5,
+        "rank": "best-match",
+        "per_page": 5
+      },
+      {
+        "type": "code",
+        "q": "repo:chatwoot/chatwoot \"private_note\"",
+        "incomplete": false,
+        "list": [
+          {
+            "path": "enterprise/lib/captain/tools/add_private_note_tool.rb",
+            "repo": "chatwoot/chatwoot",
+            "url": "https://github.com/chatwoot/chatwoot/blob/988bf990eab07c898f4238f206a1db2d2519174b/enterprise/lib/captain/tools/add_private_note_tool.rb"
+          },
+          {
+            "path": "enterprise/app/services/captain/copilot/actions/add_private_note.rb",
+            "repo": "chatwoot/chatwoot",
+            "url": "https://github.com/chatwoot/chatwoot/blob/988bf990eab07c898f4238f206a1db2d2519174b/enterprise/app/services/captain/copilot/actions/add_private_note.rb"
+          },
+          {
+            "path": "spec/enterprise/lib/captain/tools/add_private_note_tool_spec.rb",
+            "repo": "chatwoot/chatwoot",
+            "url": "https://github.com/chatwoot/chatwoot/blob/988bf990eab07c898f4238f206a1db2d2519174b/spec/enterprise/lib/captain/tools/add_private_note_tool_spec.rb"
+          },
+          {
+            "path": "app/models/macro.rb",
+            "repo": "chatwoot/chatwoot",
+            "url": "https://github.com/chatwoot/chatwoot/blob/988bf990eab07c898f4238f206a1db2d2519174b/app/models/macro.rb"
+          },
+          {
+            "path": "lib/captain/rewrite_service.rb",
+            "repo": "chatwoot/chatwoot",
+            "url": "https://github.com/chatwoot/chatwoot/blob/988bf990eab07c898f4238f206a1db2d2519174b/lib/captain/rewrite_service.rb"
+          }
+        ],
+        "total": 319,
+        "rank": "best-match",
+        "per_page": 5
+      },
+      {
+        "type": "code",
+        "q": "repo:langgenius/dify \"human_input\" path:api",
+        "incomplete": false,
+        "list": [
+          {
+            "path": "api/models/human_input.py",
+            "repo": "langgenius/dify",
+            "url": "https://github.com/langgenius/dify/blob/0e4c3d08f850ae0dcbeee179461750258664b8be/api/models/human_input.py"
+          },
+          {
+            "path": "api/fields/human_input_v2.py",
+            "repo": "langgenius/dify",
+            "url": "https://github.com/langgenius/dify/blob/0e4c3d08f850ae0dcbeee179461750258664b8be/api/fields/human_input_v2.py"
+          },
+          {
+            "path": "api/services/errors/human_input.py",
+            "repo": "langgenius/dify",
+            "url": "https://github.com/langgenius/dify/blob/0e4c3d08f850ae0dcbeee179461750258664b8be/api/services/errors/human_input.py"
+          },
+          {
+            "path": "api/services/human_input_service.py",
+            "repo": "langgenius/dify",
+            "url": "https://github.com/langgenius/dify/blob/0e4c3d08f850ae0dcbeee179461750258664b8be/api/services/human_input_service.py"
+          },
+          {
+            "path": "api/controllers/web/human_input_v2.py",
+            "repo": "langgenius/dify",
+            "url": "https://github.com/langgenius/dify/blob/0e4c3d08f850ae0dcbeee179461750258664b8be/api/controllers/web/human_input_v2.py"
+          }
+        ],
+        "total": 524,
+        "rank": "best-match",
+        "per_page": 5
+      },
+      {
+        "type": "repositories",
+        "rank": "best-match",
+        "q": "\"lead qualification\" \"human approval\" agent in:readme archived:false fork:false",
+        "incomplete": false,
+        "list": [
+          {
+            "repo": "browser-use/bux",
+            "stars": 465
+          },
+          {
+            "repo": "nusquama/n8nworkflows.xyz",
+            "stars": 2560
+          },
+          {
+            "repo": "enescingoz/awesome-n8n-templates",
+            "stars": 26837
+          },
+          {
+            "repo": "caramaschiHG/awesome-ai-agents-2026",
+            "stars": 2106
+          },
+          {
+            "repo": "Tejesh080/Free-Agentic-Workflows-in-N8N",
+            "stars": 60
+          },
+          {
+            "repo": "CALLE-AI/awesome-phone-call-agents",
+            "stars": 119
+          },
+          {
+            "repo": "Othmane-Khadri/YALC-the-GTM-operating-system",
+            "stars": 336
+          },
+          {
+            "repo": "ARUNAGIRINATHAN-K/ai-agent-registry",
+            "stars": 365
+          },
+          {
+            "repo": "j1ngg/awesome-marketing-agents",
+            "stars": 7
+          },
+          {
+            "repo": "lionelsimai/claude-skills-collection",
+            "stars": 45
+          },
+          {
+            "repo": "Mrgig7/Multi-Agent-Enterprise-CRM",
+            "stars": 29
+          },
+          {
+            "repo": "jqueryscript/awesome-claude-code",
+            "stars": 572
+          },
+          {
+            "repo": "mcpHQ/awesome-mcp-servers",
+            "stars": 136
+          },
+          {
+            "repo": "vivianaranha/Forward-Deployed-Engineer",
+            "stars": 8
+          },
+          {
+            "repo": "AIAnytime/Awesome-MCP-Servers",
+            "stars": 97
+          },
+          {
+            "repo": "revnu-app/awesome-ai-growth-agents",
+            "stars": 8
+          },
+          {
+            "repo": "DragonJAR/n8n-workflows-esp",
+            "stars": 528
+          },
+          {
+            "repo": "bybaochaule/systems-thinking-workflow-architect",
+            "stars": 7
+          },
+          {
+            "repo": "edwardtay/awesome-ai",
+            "stars": 8
+          },
+          {
+            "repo": "private-dev-ph/Myriad_AI-Driven_Lead_Qualification_CRM_Automation_System",
+            "stars": 3
+          }
+        ],
+        "total": 841,
+        "per_page": 20
+      },
+      {
+        "type": "repositories",
+        "rank": "best-match",
+        "q": "\"customer support\" \"human handoff\" \"ollama\" in:readme archived:false fork:false",
+        "incomplete": false,
+        "list": [
+          {
+            "repo": "chattermate/chattermate.chat",
+            "stars": 203
+          },
+          {
+            "repo": "linkcraftstudio/feedlog",
+            "stars": 219
+          },
+          {
+            "repo": "raksbisht/sitechat",
+            "stars": 47
+          },
+          {
+            "repo": "nusquama/n8nworkflows.xyz",
+            "stars": 2560
+          },
+          {
+            "repo": "ibrahimhajjaj/wa-agent",
+            "stars": 14
+          },
+          {
+            "repo": "PkLavc/omnichannel",
+            "stars": 54
+          },
+          {
+            "repo": "DragonJAR/n8n-workflows-esp",
+            "stars": 528
+          },
+          {
+            "repo": "klura-ai/klura",
+            "stars": 64
+          },
+          {
+            "repo": "ARUNAGIRINATHAN-K/ai-agent-registry",
+            "stars": 365
+          },
+          {
+            "repo": "asugar13/novacart-chatbot",
+            "stars": 0
+          },
+          {
+            "repo": "hay-chat/hay-core",
+            "stars": 10
+          },
+          {
+            "repo": "sucad-khalif/ai-customer-support-system",
+            "stars": 0
+          },
+          {
+            "repo": "clauderules/turbo-claude",
+            "stars": 5
+          },
+          {
+            "repo": "yangminqiu/local-ai-support-suite",
+            "stars": 0
+          },
+          {
+            "repo": "Stanford0903/TuitionMate-AI",
+            "stars": 0
+          },
+          {
+            "repo": "rohitsharmam/n8n-ai-customer-support-bot",
+            "stars": 0
+          },
+          {
+            "repo": "JaiEnfer/llm-customer-support-agent",
+            "stars": 0
+          },
+          {
+            "repo": "harryfisher18/chattermate.chat",
+            "stars": 3
+          },
+          {
+            "repo": "Jwanalysts/ism3232-module10-oop-agents",
+            "stars": 0
+          },
+          {
+            "repo": "Aron-Shany/persona-adaptive-support-agent",
+            "stars": 0
+          }
+        ],
+        "total": 481,
+        "per_page": 20
+      },
+      {
+        "type": "repositories",
+        "rank": "best-match",
+        "q": "\"预约\" \"家政\" \"工单\" in:readme archived:false fork:false",
+        "incomplete": false,
+        "list": [
+          {
+            "repo": "ynwynw/allProject",
+            "stars": 863
+          },
+          {
+            "repo": "giteecode/allProject",
+            "stars": 374
+          },
+          {
+            "repo": "OliverAAAAA/Code-Project",
+            "stars": 74
+          },
+          {
+            "repo": "codegitpro/allProject",
+            "stars": 43
+          },
+          {
+            "repo": "jasonbitsmith/muse-skills",
+            "stars": 1457
+          },
+          {
+            "repo": "badaozhai/fishmoney",
+            "stars": 7
+          },
+          {
+            "repo": "1203458848-ops/-",
+            "stars": 0
+          },
+          {
+            "repo": "34s453s/shequfuwuxitong",
+            "stars": 0
+          },
+          {
+            "repo": "LDF8899/silver-connect",
+            "stars": 1
+          },
+          {
+            "repo": "ciwuzhi1/shuxin-housekeeping",
+            "stars": 0
+          },
+          {
+            "repo": "data2/jlkj",
+            "stars": 0
+          },
+          {
+            "repo": "cuiwenya/household-AI",
+            "stars": 0
+          },
+          {
+            "repo": "cxzgood/Community-O2O-Backend-System",
+            "stars": 0
+          },
+          {
+            "repo": "jiejiehehu/smart-community",
+            "stars": 0
+          },
+          {
+            "repo": "sqq332/serviceflow-showcase",
+            "stars": 0
+          },
+          {
+            "repo": "Shamnick/local-life-ai-assistant",
+            "stars": 3
+          },
+          {
+            "repo": "Coisini-prog/springboot-vue-graduation-project-innovation",
+            "stars": 0
+          },
+          {
+            "repo": "lzf183-as/home-service",
+            "stars": 0
+          },
+          {
+            "repo": "dsgdhtttt/-qw34",
+            "stars": 0
+          },
+          {
+            "repo": "meanlink/jia-zheng-service-pai-dan-te-zheng-shai-xuan-4dny",
+            "stars": 0
+          }
+        ],
+        "total": 60,
+        "per_page": 20
+      },
+      {
+        "type": "repositories",
+        "rank": "best-match",
+        "q": "\"清洗\" \"询单\" \"跟进\" in:readme archived:false fork:false",
+        "incomplete": false,
+        "list": [
+          {
+            "repo": "h563k/chat-keeper",
+            "stars": 407
+          },
+          {
+            "repo": "kalee777777/AI-Trade-Workbench",
+            "stars": 2
+          },
+          {
+            "repo": "LRJ888-Max/Zhihu-hackathon",
+            "stars": 0
+          },
+          {
+            "repo": "leeming888/ai-workflow-demos",
+            "stars": 0
+          },
+          {
+            "repo": "LaEirt/pk-changelog",
+            "stars": 0
+          },
+          {
+            "repo": "jacl-coder/OneBook-AI",
+            "stars": 0
+          },
+          {
+            "repo": "Cayden-D/XT_CRM",
+            "stars": 0
+          },
+          {
+            "repo": "123heixiazi/-Python-",
+            "stars": 0
+          },
+          {
+            "repo": "20723015/Evocomagent",
+            "stars": 0
+          },
+          {
+            "repo": "chris15911053487-cyber/online-report",
+            "stars": 0
+          },
+          {
+            "repo": "kkone1238899/x-viral-video-scripts",
+            "stars": 1
+          }
+        ],
+        "total": 11,
+        "per_page": 20
+      },
+      {
+        "type": "repositories",
+        "rank": "best-match",
+        "q": "\"fulfillment\" \"approval\" \"manual\" \"agent\" in:readme archived:false fork:false",
+        "incomplete": false,
+        "list": [
+          {
+            "repo": "stripe/link-cli",
+            "stars": 950
+          },
+          {
+            "repo": "microsoft/Learn-Microsoft-Agent-Framework-with-Foundry-ZavaShop-Supply-Chain-Workshop",
+            "stars": 48
+          },
+          {
+            "repo": "msitarzewski/agency-agents",
+            "stars": 175708
+          },
+          {
+            "repo": "Clipcat-ai/clipcat-skill",
+            "stars": 671
+          },
+          {
+            "repo": "CALLE-AI/awesome-phone-call-agents",
+            "stars": 119
+          },
+          {
+            "repo": "ai-for-developers/awesome-ai-coding-tools",
+            "stars": 2367
+          },
+          {
+            "repo": "Yanyutin753/LambChat",
+            "stars": 232
+          },
+          {
+            "repo": "VirtoCommerce/vc-module-catalog",
+            "stars": 34
+          },
+          {
+            "repo": "punkpeye/awesome-remote-mcp-servers",
+            "stars": 5805
+          },
+          {
+            "repo": "SalesforceLabs/revenue-cloud-foundations",
+            "stars": 55
+          },
+          {
+            "repo": "dali-benothmen/woml",
+            "stars": 175
+          },
+          {
+            "repo": "bgaldino/rlm-base-dev",
+            "stars": 47
+          },
+          {
+            "repo": "cursor/plugins",
+            "stars": 25219
+          },
+          {
+            "repo": "codeofaxel/Kiln",
+            "stars": 310
+          },
+          {
+            "repo": "OrcaQubits/agentic-commerce-skills-plugins",
+            "stars": 44
+          },
+          {
+            "repo": "Zhiyuan-Fan/Awesome-DeepSeek-Harness-Plugins",
+            "stars": 542
+          },
+          {
+            "repo": "jbwashington/ebay-mcp",
+            "stars": 21
+          },
+          {
+            "repo": "xpaysh/awesome-x402",
+            "stars": 315
+          },
+          {
+            "repo": "pierpaolo28/Awesome-FDE-Roadmap",
+            "stars": 1694
+          },
+          {
+            "repo": "eco/eco-routes",
+            "stars": 14
+          }
+        ],
+        "total": 3480,
+        "per_page": 20
+      }
+    ],
+    "repos": [
+      {
+        "archived": false,
+        "fork": false,
+        "pushed_at": "2026-12-15T16:50:42Z",
+        "repo": "activepieces/activepieces",
+        "stars": 26117,
+        "url": "https://github.com/activepieces/activepieces"
+      },
+      {
+        "archived": false,
+        "fork": false,
+        "pushed_at": "2026-12-15T16:26:18Z",
+        "repo": "agno-agi/agno",
+        "stars": 43512,
+        "url": "https://github.com/agno-agi/agno"
+      },
+      {
+        "archived": false,
+        "fork": false,
+        "pushed_at": "2026-12-15T16:11:04Z",
+        "repo": "chatwoot/chatwoot",
+        "stars": 41499,
+        "url": "https://github.com/chatwoot/chatwoot"
+      },
+      {
+        "archived": false,
+        "fork": false,
+        "pushed_at": "2026-12-15T16:52:25Z",
+        "repo": "CherryHQ/cherry-studio",
+        "stars": 54451,
+        "url": "https://github.com/CherryHQ/cherry-studio"
+      },
+      {
+        "archived": false,
+        "fork": false,
+        "pushed_at": "2026-12-15T15:56:36Z",
+        "repo": "crewAIInc/crewAI",
+        "stars": 61910,
+        "url": "https://github.com/crewAIInc/crewAI"
+      },
+      {
+        "archived": false,
+        "fork": false,
+        "pushed_at": "2026-12-15T16:46:55Z",
+        "repo": "deepset-ai/haystack",
+        "stars": 27242,
+        "url": "https://github.com/deepset-ai/haystack"
+      },
+      {
+        "archived": false,
+        "fork": false,
+        "pushed_at": "2026-12-15T13:29:29Z",
+        "repo": "frappe/crm",
+        "stars": 4132,
+        "url": "https://github.com/frappe/crm"
+      },
+      {
+        "archived": false,
+        "fork": false,
+        "pushed_at": "2026-12-15T16:43:56Z",
+        "repo": "google/adk-python",
+        "stars": 22668,
+        "url": "https://github.com/google/adk-python"
+      },
+      {
+        "archived": false,
+        "fork": false,
+        "pushed_at": "2026-12-15T15:07:02Z",
+        "repo": "GroundedCoreAI/nexusdesk",
+        "stars": 186,
+        "url": "https://github.com/GroundedCoreAI/nexusdesk"
+      },
+      {
+        "archived": false,
+        "fork": false,
+        "pushed_at": "2026-09-05T01:01:29Z",
+        "repo": "junjiezhang207/fulfillops-agent",
+        "stars": 192,
+        "url": "https://github.com/junjiezhang207/fulfillops-agent"
+      },
+      {
+        "archived": false,
+        "fork": false,
+        "pushed_at": "2026-12-15T16:48:25Z",
+        "repo": "langbot-app/LangBot",
+        "stars": 24995,
+        "url": "https://github.com/langbot-app/LangBot"
+      },
+      {
+        "archived": false,
+        "fork": false,
+        "pushed_at": "2026-12-14T23:05:17Z",
+        "repo": "langchain-ai/langgraph",
+        "stars": 46355,
+        "url": "https://github.com/langchain-ai/langgraph"
+      },
+      {
+        "archived": false,
+        "fork": false,
+        "pushed_at": "2026-12-15T16:51:17Z",
+        "repo": "langflow-ai/langflow",
+        "stars": 157292,
+        "url": "https://github.com/langflow-ai/langflow"
+      },
+      {
+        "archived": false,
+        "fork": false,
+        "pushed_at": "2026-12-15T16:47:03Z",
+        "repo": "langgenius/dify",
+        "stars": 163107,
+        "url": "https://github.com/langgenius/dify"
+      },
+      {
+        "archived": false,
+        "fork": false,
+        "pushed_at": "2026-02-04T12:34:43Z",
+        "repo": "Mrgig7/Multi-Agent-Enterprise-CRM",
+        "stars": 29,
+        "url": "https://github.com/Mrgig7/Multi-Agent-Enterprise-CRM"
+      },
+      {
+        "archived": false,
+        "fork": false,
+        "pushed_at": "2026-12-15T16:52:03Z",
+        "repo": "n8n-io/n8n",
+        "stars": 214239,
+        "url": "https://github.com/n8n-io/n8n"
+      },
+      {
+        "archived": false,
+        "fork": false,
+        "pushed_at": "2026-12-15T16:22:08Z",
+        "repo": "openai/openai-agents-python",
+        "stars": 31268,
+        "url": "https://github.com/openai/openai-agents-python"
+      },
+      {
+        "archived": false,
+        "fork": false,
+        "pushed_at": "2026-12-15T16:51:56Z",
+        "repo": "pydantic/pydantic-ai",
+        "stars": 21713,
+        "url": "https://github.com/pydantic/pydantic-ai"
+      },
+      {
+        "archived": false,
+        "fork": false,
+        "pushed_at": "2026-12-15T10:24:40Z",
+        "repo": "simstudioai/sim",
+        "stars": 30317,
+        "url": "https://github.com/simstudioai/sim"
+      },
+      {
+        "archived": false,
+        "fork": false,
+        "pushed_at": "2026-12-15T16:52:01Z",
+        "repo": "twentyhq/twenty",
+        "stars": 62289,
+        "url": "https://github.com/twentyhq/twenty"
+      }
+    ],
+    "fixedFiles": [
+      {
+        "url": "https://github.com/activepieces/activepieces/blob/04f4203146560b58566e42e0dc365572a57a9191/docs/agents/tools.mdx",
+        "bytes": 3929,
+        "sha256": "19513286a5e18339271d21d7be039fe653a1e676ff3bdc4ddcaa509b70eb565c"
+      },
+      {
+        "url": "https://github.com/activepieces/activepieces/blob/04f4203146560b58566e42e0dc365572a57a9191/docs/flows/ai-router.mdx",
+        "bytes": 7960,
+        "sha256": "7d864d7d887673f5d2204ceee0b2d2d1ec9c8cfb00162d0f7cbdb01109027648"
+      },
+      {
+        "url": "https://github.com/activepieces/activepieces/blob/04f4203146560b58566e42e0dc365572a57a9191/docs/flows/debugging-runs.mdx",
+        "bytes": 2429,
+        "sha256": "07c5b3739d67403d93462f0ae9628fc70a844ec58ba0d1c2cb9f6119817f012f"
+      },
+      {
+        "url": "https://github.com/activepieces/activepieces/blob/04f4203146560b58566e42e0dc365572a57a9191/docs/flows/flow-approvals.mdx",
+        "bytes": 2840,
+        "sha256": "ce867f1af79bf52ee8f0c39e4941cd7b8d5d1cba16e4f654fad953e2a92f60bf"
+      },
+      {
+        "url": "https://github.com/activepieces/activepieces/blob/04f4203146560b58566e42e0dc365572a57a9191/LICENSE",
+        "bytes": 1629,
+        "sha256": "d490fc48488c4f5a721d354f0a5cce0972c7e3de768ac3e0c5851c3de79f3c9b"
+      },
+      {
+        "url": "https://github.com/activepieces/activepieces/blob/04f4203146560b58566e42e0dc365572a57a9191/README.md",
+        "bytes": 92212,
+        "sha256": "b159d84d19ea2505143a1d369416b8f5ef63540e9530bd2f20f8bd0e3e0c70bf"
+      },
+      {
+        "url": "https://github.com/agno-agi/agno/blob/e699dd45f12f5f54b4570b9571e353c45611db53/libs/agno/agno/db/sqlite/sqlite.py",
+        "bytes": 483611,
+        "sha256": "6054e83957c9ac5b1e7eb25920cef10555f44c5e3c9610f0578ec974da0bd9ab"
+      },
+      {
+        "url": "https://github.com/agno-agi/agno/blob/e699dd45f12f5f54b4570b9571e353c45611db53/libs/agno/agno/models/fallback.py",
+        "bytes": 22810,
+        "sha256": "565001e9f88f03c6016f3aa680382084267102e33fe5c4fa132952cc94b60bce"
+      },
+      {
+        "url": "https://github.com/agno-agi/agno/blob/e699dd45f12f5f54b4570b9571e353c45611db53/libs/agno/agno/models/ollama/chat.py",
+        "bytes": 17692,
+        "sha256": "99ea6aec16e9e11521930e90d6b1b3f88208525d754d1a4b3a23bbae958a90df"
+      },
+      {
+        "url": "https://github.com/agno-agi/agno/blob/e699dd45f12f5f54b4570b9571e353c45611db53/libs/agno/agno/run/approval.py",
+        "bytes": 43261,
+        "sha256": "e151a1a664b7d6f50c9e106da359fdd011e435d02873d21d1b9fa689f7e2d525"
+      },
+      {
+        "url": "https://github.com/agno-agi/agno/blob/e699dd45f12f5f54b4570b9571e353c45611db53/libs/agno/agno/team/team.py",
+        "bytes": 92995,
+        "sha256": "e7435d2d2c699b9c402568576c180e0438a50fcb29e1377a9cbffefa2739fdd2"
+      },
+      {
+        "url": "https://github.com/agno-agi/agno/blob/e699dd45f12f5f54b4570b9571e353c45611db53/README.md",
+        "bytes": 6177,
+        "sha256": "12dd410bfe18679095d2b63fe0cd0852d4e60c47d9b53245d2237836c1eedcae"
+      },
+      {
+        "url": "https://github.com/chatwoot/chatwoot/blob/f2f360b04947dfc5005644cadec5d7f674633f52/app/models/conversation.rb",
+        "bytes": 16843,
+        "sha256": "a88e1d63d9bf0d31c4be5ce26daa1b5aab1c75344563db3f9c7074c88041ef9a"
+      },
+      {
+        "url": "https://github.com/chatwoot/chatwoot/blob/f2f360b04947dfc5005644cadec5d7f674633f52/app/models/message.rb",
+        "bytes": 20550,
+        "sha256": "66fce48257fc922933d03981fa01b022153ac2ad7fc42beff6de6c497bb892a7"
+      },
+      {
+        "url": "https://github.com/chatwoot/chatwoot/blob/f2f360b04947dfc5005644cadec5d7f674633f52/enterprise/lib/captain/tools/handoff_tool.rb",
+        "bytes": 5274,
+        "sha256": "f3731db99db13552ad456910448830f2610a40c26a814a86d47b659671c0a73d"
+      },
+      {
+        "url": "https://github.com/chatwoot/chatwoot/blob/f2f360b04947dfc5005644cadec5d7f674633f52/LICENSE",
+        "bytes": 1581,
+        "sha256": "602d38a808315f221a5e72e2e90e40cb9300f09aa4b317a6a8f1a0c7a3d2175d"
+      },
+      {
+        "url": "https://github.com/chatwoot/chatwoot/blob/f2f360b04947dfc5005644cadec5d7f674633f52/README.md",
+        "bytes": 7617,
+        "sha256": "00b1867b3e486325ff35a8d5194e937974a02cab39cbbc0a0d9846e3c1ff1ac7"
+      },
+      {
+        "url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/docs/website/content/advanced-basic/agent.md",
+        "bytes": 2817,
+        "sha256": "3bc2dd8f277ea577cfe4057dd4c1adf8a4b21e498d4a0ff0715bfc689cf75133"
+      },
+      {
+        "url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/docs/website/content/pre-basic/providers/ollama.md",
+        "bytes": 4747,
+        "sha256": "cfcb94e4fd87c1c07a761f7d99b79bed3d6cad6b3d5ea178e273bf911c15c4b8"
+      },
+      {
+        "url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/README.md",
+        "bytes": 15412,
+        "sha256": "53dc0af16af6bc52bf3f7eed1004ae0e71bd0a4465ff6c195583dfdce2a41951"
+      },
+      {
+        "url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/src/renderer/services/agentDraftHandoff.ts",
+        "bytes": 1177,
+        "sha256": "f4a90ddb6caa1f49cc484a5e241a8034bde6bd1034720f9f305fd35b09d29a5b"
+      },
+      {
+        "url": "https://github.com/CherryHQ/cherry-studio/blob/1fa4611dbb5ad63a71de45b3086f9963d8ec29a0/src/shared/ai/commandApproval.ts",
+        "bytes": 208,
+        "sha256": "1e7e57e558f8f8c615d3de83679b51c309959a1b952538ecfcbcc14c7fba9d58"
+      },
+      {
+        "url": "https://github.com/crewAIInc/crewAI/blob/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150/docs/edge/en/concepts/flows.mdx",
+        "bytes": 52358,
+        "sha256": "ebef87423413bac6cbef856d80cdd8ac9fa75ee9f7510584a96d43af0386a1af"
+      },
+      {
+        "url": "https://github.com/crewAIInc/crewAI/blob/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150/docs/edge/en/concepts/llms.mdx",
+        "bytes": 54842,
+        "sha256": "85ec13e80ad74723fa511a9119e4983c0bc383f24fe56fc14cd8ee5d7ef4dd91"
+      },
+      {
+        "url": "https://github.com/crewAIInc/crewAI/blob/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150/docs/edge/en/learn/human-in-the-loop.mdx",
+        "bytes": 6900,
+        "sha256": "2ff875b6d5d03a48e31a0a1b21229d777afc2698a5828ac4707cc691552599f2"
+      },
+      {
+        "url": "https://github.com/crewAIInc/crewAI/blob/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150/README.md",
+        "bytes": 32506,
+        "sha256": "3b866b40b1b23058e4fc3cc8ee6194a96bfa9b1d18c82724f8990fd0dd2814cf"
+      },
+      {
+        "url": "https://github.com/deepset-ai/haystack/blob/ec258fcb9d152cf5cc2fd0e3ce19c053dfd8ec72/docs-website/reference/integrations-api/ollama.md",
+        "bytes": 17458,
+        "sha256": "28e16a81f24eeb99397b0453e28acf595d54d8b35ba5b4041fa7a8dfe480b4cf"
+      },
+      {
+        "url": "https://github.com/deepset-ai/haystack/blob/ec258fcb9d152cf5cc2fd0e3ce19c053dfd8ec72/haystack/components/generators/chat/fallback.py",
+        "bytes": 14099,
+        "sha256": "a83eb720f6bd49444c3dd55b5aa7a88d27a24920915e2708808d2572c9ae0ff1"
+      },
+      {
+        "url": "https://github.com/deepset-ai/haystack/blob/ec258fcb9d152cf5cc2fd0e3ce19c053dfd8ec72/haystack/core/pipeline/breakpoint.py",
+        "bytes": 13619,
+        "sha256": "1338b4df8afe5cd2a075c8473b62f87529d74b75964052bedbcc204d6ecc2dc4"
+      },
+      {
+        "url": "https://github.com/deepset-ai/haystack/blob/ec258fcb9d152cf5cc2fd0e3ce19c053dfd8ec72/haystack/core/pipeline/pipeline.py",
+        "bytes": 66739,
+        "sha256": "26e70ca9421979731c82d96aa7b48fa31bb5b3de5fd005c705676dc877479e7a"
+      },
+      {
+        "url": "https://github.com/deepset-ai/haystack/blob/ec258fcb9d152cf5cc2fd0e3ce19c053dfd8ec72/haystack/hooks/human_in_the_loop/hooks.py",
+        "bytes": 6330,
+        "sha256": "beedc260f1b5af139e0a52b0818091974d3fafb7deaec3239998cd1140532628"
+      },
+      {
+        "url": "https://github.com/deepset-ai/haystack/blob/ec258fcb9d152cf5cc2fd0e3ce19c053dfd8ec72/haystack/tools/agent_tool.py",
+        "bytes": 13587,
+        "sha256": "e37afd6530b88877044d89e512b3db554ef87fe8e0bcad99a3cd281b329c62e8"
+      },
+      {
+        "url": "https://github.com/deepset-ai/haystack/blob/ec258fcb9d152cf5cc2fd0e3ce19c053dfd8ec72/README.md",
+        "bytes": 13775,
+        "sha256": "90c67929395ae4c039eda037ab5ec772a91e21c02ee84862d6ac69367b596657"
+      },
+      {
+        "url": "https://github.com/frappe/crm/blob/a2b7243f7eb5eb6caf5ece56112fcbd916c6bc61/crm/fcrm/doctype/crm_lead/crm_lead.py",
+        "bytes": 17592,
+        "sha256": "854fe27e03a7fa11202d80abde3ccf81419154a8a7fed4c92c3e507069ad2752"
+      },
+      {
+        "url": "https://github.com/frappe/crm/blob/a2b7243f7eb5eb6caf5ece56112fcbd916c6bc61/crm/fcrm/doctype/crm_task/crm_task.py",
+        "bytes": 2228,
+        "sha256": "0b8ec4e2f5d39051d827416c61e367c43755634fd5cb13cddcce67bc311d5ce3"
+      },
+      {
+        "url": "https://github.com/frappe/crm/blob/a2b7243f7eb5eb6caf5ece56112fcbd916c6bc61/frontend/src/components/FlowChat/ApprovalCards.vue",
+        "bytes": 5603,
+        "sha256": "6c52bc00104fcdca5c88230de995d5b28e4e3fcc94697340bd8e7e72fc49736d"
+      },
+      {
+        "url": "https://github.com/frappe/crm/blob/a2b7243f7eb5eb6caf5ece56112fcbd916c6bc61/README.md",
+        "bytes": 9312,
+        "sha256": "f535eecd3566b3951635ccd0a24b23699367462d3e6e131caa62beffd0dbf31d"
+      },
+      {
+        "url": "https://github.com/google/adk-python/blob/ca937f769cd52d42bbdb5ee87c51d3014f79171b/contributing/samples/hitl/human_in_loop/main.py",
+        "bytes": 9503,
+        "sha256": "69294a009ad23189cc9268e0f00b20d1b457bb6af25d7adee350a17d6a52cf73"
+      },
+      {
+        "url": "https://github.com/google/adk-python/blob/ca937f769cd52d42bbdb5ee87c51d3014f79171b/contributing/samples/models/hello_world_ollama/main.py",
+        "bytes": 2564,
+        "sha256": "6cde2b3a9ebed766aede1026a4567c1ddc1007570bc53da9fe96185650a59afd"
+      },
+      {
+        "url": "https://github.com/google/adk-python/blob/ca937f769cd52d42bbdb5ee87c51d3014f79171b/README.md",
+        "bytes": 9443,
+        "sha256": "8b0cd55238141600f57ebfd1ac128136369ed8131fc9e752425c72ce95a51a59"
+      },
+      {
+        "url": "https://github.com/google/adk-python/blob/ca937f769cd52d42bbdb5ee87c51d3014f79171b/src/google/adk/agents/llm_agent.py",
+        "bytes": 54455,
+        "sha256": "63b65356188ea3640b2bf63a2159c45240df922031e69c02a13ad75b67827e50"
+      },
+      {
+        "url": "https://github.com/google/adk-python/blob/ca937f769cd52d42bbdb5ee87c51d3014f79171b/src/google/adk/sessions/database_session_service.py",
+        "bytes": 43299,
+        "sha256": "e4add8b775bc97345795a34597ce009076b859f921b4b00c4a957273d088b23d"
+      },
+      {
+        "url": "https://github.com/google/adk-python/blob/ca937f769cd52d42bbdb5ee87c51d3014f79171b/tests/unittests/agents/test_resumable_llm_agent.py",
+        "bytes": 10593,
+        "sha256": "695e9b2659e21eb495e15ebc437217259bc07e86dd0de5364c19501925e465b6"
+      },
+      {
+        "url": "https://github.com/GroundedCoreAI/nexusdesk/blob/091c3fa392785c9744972147fa8d00b664f07c82/backend/migrations/versions/0008_ticketing.py",
+        "bytes": 9751,
+        "sha256": "119136fa6da3cc20203a4ad87170f9faf492478383c3ed1aef21c0dde5ee7adf"
+      },
+      {
+        "url": "https://github.com/GroundedCoreAI/nexusdesk/blob/091c3fa392785c9744972147fa8d00b664f07c82/backend/migrations/versions/0042_approval_requests.py",
+        "bytes": 1298,
+        "sha256": "ed997564a6300a4e787120b79156c98dfa622676577d9f8ffb0469c11334f8c8"
+      },
+      {
+        "url": "https://github.com/GroundedCoreAI/nexusdesk/blob/091c3fa392785c9744972147fa8d00b664f07c82/docs/requirement/customer-service/human-workbench-v1.md",
+        "bytes": 11498,
+        "sha256": "042e5bc87ca6fcfc9748906b30782e5aec99c52aacd0c6fd97cf5b724d9fef47"
+      },
+      {
+        "url": "https://github.com/GroundedCoreAI/nexusdesk/blob/091c3fa392785c9744972147fa8d00b664f07c82/README.md",
+        "bytes": 16405,
+        "sha256": "78d93ea89f35109b96e510f0ff477e823db4e81a04d56ee3f626e901d7932f74"
+      },
+      {
+        "url": "https://github.com/junjiezhang207/fulfillops-agent/blob/61e2896d1166f795274048978a9eecf8053493a4/app/workflows/fulfillment/graph.py",
+        "bytes": 4956,
+        "sha256": "75a04e3be520a337d2f052c5b20ce7aea8fb2b9db50d37bb5ff6dd46c34cd431"
+      },
+      {
+        "url": "https://github.com/junjiezhang207/fulfillops-agent/blob/61e2896d1166f795274048978a9eecf8053493a4/app/workflows/fulfillment/nodes.py",
+        "bytes": 93123,
+        "sha256": "78a4cf23abefe98b9df8b4a4dd3c32a00af8d0cf3e6542cff7d6f6d4e31c2660"
+      },
+      {
+        "url": "https://github.com/junjiezhang207/fulfillops-agent/blob/61e2896d1166f795274048978a9eecf8053493a4/config/model_gateway.yaml",
+        "bytes": 16835,
+        "sha256": "67d30eee1230053c800295b6c0b991bf6f3a426c871b6e8bf2601e386c288725"
+      },
+      {
+        "url": "https://github.com/junjiezhang207/fulfillops-agent/blob/61e2896d1166f795274048978a9eecf8053493a4/README.md",
+        "bytes": 8836,
+        "sha256": "dc0e2da623e2c4876a539c17924e83e71f9e788103f0993d557c4211908d5669"
+      },
+      {
+        "url": "https://github.com/langbot-app/LangBot/blob/cf1a14eddb3e4b19c0a5815d0bc200c5fc31286a/docs/en/usage/models/readme.mdx",
+        "bytes": 4177,
+        "sha256": "522eadd2a66d61c981bfa7c989dc9ae0a7af5834c19c60e325685e56cdc8d4c7"
+      },
+      {
+        "url": "https://github.com/langbot-app/LangBot/blob/cf1a14eddb3e4b19c0a5815d0bc200c5fc31286a/docs/en/usage/workflows.mdx",
+        "bytes": 21565,
+        "sha256": "abf5bcfc15f5d38925f305ed99e21b6c13f8ace985358f7861b4cc6be8df6028"
+      },
+      {
+        "url": "https://github.com/langbot-app/LangBot/blob/cf1a14eddb3e4b19c0a5815d0bc200c5fc31286a/plugins/misc/HandoffBridge/README.md",
+        "bytes": 9986,
+        "sha256": "023645ba0d58c3d828052a91cc82895809d7b257e000ad1669f69f5518398308"
+      },
+      {
+        "url": "https://github.com/langbot-app/LangBot/blob/cf1a14eddb3e4b19c0a5815d0bc200c5fc31286a/README.md",
+        "bytes": 10620,
+        "sha256": "203df2e34dff54c1ddec56a24f81cf25093cc01e8a1ce9efb40daeed663d4025"
+      },
+      {
+        "url": "https://github.com/langbot-app/LangBot/blob/cf1a14eddb3e4b19c0a5815d0bc200c5fc31286a/src/langbot/pkg/provider/modelmgr/requesters/ollamachat.yaml",
+        "bytes": 702,
+        "sha256": "453bfa3409ddede2d2a0ba0337900f7a2c9c7690460f498f1cbb4749c23f7205"
+      },
+      {
+        "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/checkpoint-sqlite/langgraph/checkpoint/sqlite/__init__.py",
+        "bytes": 25931,
+        "sha256": "9002925503e8bb11e71deba3df345b1d3cf13d898488bb866b36ff6731769e19"
+      },
+      {
+        "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/langgraph/langgraph/graph/state.py",
+        "bytes": 76931,
+        "sha256": "b0e3a979dcc5e4d79786e75982f6cfb4a1555d36814a2d76ab55b5c042dee370"
+      },
+      {
+        "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/langgraph/langgraph/pregel/_retry.py",
+        "bytes": 32992,
+        "sha256": "41f0594ce3b74472d644a2d38fc5e19e8a047692774b9709308c2b3dbd42b5fd"
+      },
+      {
+        "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/langgraph/langgraph/types.py",
+        "bytes": 40361,
+        "sha256": "e7faf2c419f5c86332d654aa968fbb5d74c61c9e153d285ab94e9a54d0222d2c"
+      },
+      {
+        "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/README.md",
+        "bytes": 6395,
+        "sha256": "3a13e257af1216962d53d72414a7f44ac1fc5cea34d994bdff60ea2a3b045933"
+      },
+      {
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/docs/docs/Components/a2a-agent.mdx",
+        "bytes": 4682,
+        "sha256": "f84418eed9e1ef0bb79b929c7d8afd5c23ee3232a72fa9c4ce7fcb65c0181068"
+      },
+      {
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/docs/docs/Components/bundles-ollama.mdx",
+        "bytes": 4109,
+        "sha256": "22b3794a35a2faec630bfd78caa8220ed8fc8a11defef9287d9b9ac031f58375"
+      },
+      {
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/docs/docs/Components/smart-router.mdx",
+        "bytes": 13743,
+        "sha256": "b5d6dd691391a79dd4f1dde6097a120676519f2a1aa603d6082a50137e55ab36"
+      },
+      {
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/docs/docs/Develop/traces.mdx",
+        "bytes": 2775,
+        "sha256": "7db77ac00229345347f4c5caff4e3e331c5a15124a521a764eaa4a7bfe92d5f7"
+      },
+      {
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/docs/docs/Flows/human-in-the-loop.mdx",
+        "bytes": 1628,
+        "sha256": "edbdb041ade8a3e4f7dab8c88bbc7cad0d761182d4a721fe4e303d764ee5458c"
+      },
+      {
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/README.md",
+        "bytes": 5615,
+        "sha256": "2d68354fda9b9e042fc726051c7957c70c6c153741f2da3863d05cf113fb5fdf"
+      },
+      {
+        "url": "https://github.com/langgenius/dify/blob/1d0521d7f83938c9dd56d432c3610b37e6970603/api/models/human_input.py",
+        "bytes": 12617,
+        "sha256": "32c1726debcf2e7cd9fb4f7c87f3677a8d283bc637a3e571e690af573ef53d59"
+      },
+      {
+        "url": "https://github.com/langgenius/dify/blob/1d0521d7f83938c9dd56d432c3610b37e6970603/api/tests/e2e_tests/containers/core/workflow/test_human_input_resume_node_execution.py",
+        "bytes": 14285,
+        "sha256": "d717acdea02c262c7408437593ba77a6582c3d4d8588ee2359683b857f66b687"
+      },
+      {
+        "url": "https://github.com/langgenius/dify/blob/1d0521d7f83938c9dd56d432c3610b37e6970603/LICENSE",
+        "bytes": 1801,
+        "sha256": "232cf91474932d5110ed304e53b6b742a58463857c571fae803fdf2ac36d7bb3"
+      },
+      {
+        "url": "https://github.com/langgenius/dify/blob/1d0521d7f83938c9dd56d432c3610b37e6970603/README.md",
+        "bytes": 12785,
+        "sha256": "81a960f6d59aeffa60a319dfe84ebb6d2372679d7343c4a0a60cf86d7faf8146"
+      },
+      {
+        "url": "https://github.com/Mrgig7/Multi-Agent-Enterprise-CRM/blob/0dd7c795ac0bb57698241c9481741637751768e8/agents/src/agents/sales.py",
+        "bytes": 11724,
+        "sha256": "ea8a52dccd42900018a0b8135ab759e1fff9214529b4a0359238ceb8b352da1d"
+      },
+      {
+        "url": "https://github.com/Mrgig7/Multi-Agent-Enterprise-CRM/blob/0dd7c795ac0bb57698241c9481741637751768e8/agents/src/governance/approval_service.py",
+        "bytes": 4532,
+        "sha256": "8e55eddf840cb36f0391c01f80ba7142d1960a92313ccd9c831450e2873378c6"
+      },
+      {
+        "url": "https://github.com/Mrgig7/Multi-Agent-Enterprise-CRM/blob/0dd7c795ac0bb57698241c9481741637751768e8/agents/src/replay/api.py",
+        "bytes": 7269,
+        "sha256": "8a957bd7b02e6b77089819ccaf4030587387da98a387e4a84ea87640e2ae3b7a"
+      },
+      {
+        "url": "https://github.com/Mrgig7/Multi-Agent-Enterprise-CRM/blob/0dd7c795ac0bb57698241c9481741637751768e8/agents/tests/test_approval_workflow.py",
+        "bytes": 1600,
+        "sha256": "3d6d7adf7a1cfec6359f1bd49d1ca86eac16005043bd0a27463b582319c8466b"
+      },
+      {
+        "url": "https://github.com/Mrgig7/Multi-Agent-Enterprise-CRM/blob/0dd7c795ac0bb57698241c9481741637751768e8/README.md",
+        "bytes": 20314,
+        "sha256": "17409c6ba0585f6f140937997c2232524acd9deebe0bf7e46a4632847e3eb64e"
+      },
+      {
+        "url": "https://github.com/n8n-io/n8n/blob/62f9362faa80d5e1bc160641f6c78eebc75050ef/LICENSE.md",
+        "bytes": 4445,
+        "sha256": "d2f621f59aa4c10eab79b6333e59d9d3d5b53307dcfd16dbd75e40e679e84965"
+      },
+      {
+        "url": "https://github.com/n8n-io/n8n/blob/62f9362faa80d5e1bc160641f6c78eebc75050ef/packages/@n8n/nodes-langchain/nodes/agents/Agent/AgentTool.node.ts",
+        "bytes": 1125,
+        "sha256": "1aec037c42e195fb7b1f528bd90e769f05f2fcae5138ea92a8275beb75c8f34a"
+      },
+      {
+        "url": "https://github.com/n8n-io/n8n/blob/62f9362faa80d5e1bc160641f6c78eebc75050ef/packages/@n8n/nodes-langchain/nodes/llms/LMChatOllama/LmChatOllama.node.ts",
+        "bytes": 2683,
+        "sha256": "f01c05d6537b676c99465b086e0d93cd3103ceb66641758fa376da805bf0a6f2"
+      },
+      {
+        "url": "https://github.com/n8n-io/n8n/blob/62f9362faa80d5e1bc160641f6c78eebc75050ef/packages/@n8n/nodes-langchain/nodes/ModelSelector/ModelSelector.node.ts",
+        "bytes": 6593,
+        "sha256": "f8f6656cdda21efb1e529bfedd2eeea1c2a370b53ace9c981962e156c88d9c36"
+      },
+      {
+        "url": "https://github.com/n8n-io/n8n/blob/62f9362faa80d5e1bc160641f6c78eebc75050ef/packages/nodes-base/nodes/Wait/Wait.node.ts",
+        "bytes": 16448,
+        "sha256": "53eb5b63706ba4b40ff340e3f4b5fa0217871f1de84013b321d3065a056b7f70"
+      },
+      {
+        "url": "https://github.com/n8n-io/n8n/blob/62f9362faa80d5e1bc160641f6c78eebc75050ef/README.md",
+        "bytes": 3996,
+        "sha256": "2883ac16a971679a2b46fbedd2b8361fc3bde58388ac463a707ff66687a34225"
+      },
+      {
+        "url": "https://github.com/openai/openai-agents-python/blob/f997fdc44f9a99b6c41d5b75ea59620100144c58/docs/handoffs.md",
+        "bytes": 14598,
+        "sha256": "10b3257a99399cf221cf6102592c65a57dfa6f14119dc55c892a5be18d8979ba"
+      },
+      {
+        "url": "https://github.com/openai/openai-agents-python/blob/f997fdc44f9a99b6c41d5b75ea59620100144c58/docs/human_in_the_loop.md",
+        "bytes": 24165,
+        "sha256": "043703aea96103d2f4c14f6f9e8805c1bf92aa34b3038fac1c5087d3c25ba156"
+      },
+      {
+        "url": "https://github.com/openai/openai-agents-python/blob/f997fdc44f9a99b6c41d5b75ea59620100144c58/docs/models/index.md",
+        "bytes": 54022,
+        "sha256": "de6329ae0ab751bf877fee0b9a0bedc62c2fbf45b29d536d67ba6f9c75d04861"
+      },
+      {
+        "url": "https://github.com/openai/openai-agents-python/blob/f997fdc44f9a99b6c41d5b75ea59620100144c58/docs/sessions/index.md",
+        "bytes": 35417,
+        "sha256": "ec2373f4f06f409dc50109a25cdd8cad96c869b35738cca798f9bfbfbc98ebc4"
+      },
+      {
+        "url": "https://github.com/openai/openai-agents-python/blob/f997fdc44f9a99b6c41d5b75ea59620100144c58/docs/tracing.md",
+        "bytes": 17207,
+        "sha256": "e9ad561cff160f71813de2fad7df6c306f0af98f709c46a1b5c996afc24db658"
+      },
+      {
+        "url": "https://github.com/openai/openai-agents-python/blob/f997fdc44f9a99b6c41d5b75ea59620100144c58/examples/decisions/model_router.py",
+        "bytes": 1780,
+        "sha256": "90abd69b6ecd6575b90e81ff125c4f34ebc2a0bce295edf374f99deb1c189fb9"
+      },
+      {
+        "url": "https://github.com/openai/openai-agents-python/blob/f997fdc44f9a99b6c41d5b75ea59620100144c58/README.md",
+        "bytes": 9009,
+        "sha256": "cf68cb43182d6ea4f79a32421f6723e8ee2cc0f68f97524da7f300e9fc77940b"
+      },
+      {
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/docs/capabilities/model-fallback.md",
+        "bytes": 57416,
+        "sha256": "b4307bb1f214ad3c4c7669e28c526fd4e2ada97e75872c183e2f68690e504a95"
+      },
+      {
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/docs/deferred-tools.md",
+        "bytes": 40452,
+        "sha256": "c9f4a3ea5da3fb65c9c5e3dbc4c3f1ce70da2abd5b0db4d1d85a8db5869cff4f"
+      },
+      {
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/docs/durable_execution/overview.md",
+        "bytes": 17527,
+        "sha256": "2ba50a3cd10658c8b824a40eca2d2a00c3e3e25887d536686c8b068a5282ecd6"
+      },
+      {
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/docs/models/ollama.md",
+        "bytes": 3935,
+        "sha256": "7bb982423128a73ae51602ca9ae91df673de6a99b664a05db17f4f58ecb6b064"
+      },
+      {
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/docs/multi-agent-applications.md",
+        "bytes": 27268,
+        "sha256": "2fa38041c43aa325ad11c514d106e6ba2e2c9937ae16703b0f5aff1f1181539c"
+      },
+      {
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/README.md",
+        "bytes": 26585,
+        "sha256": "aee3a0c7501528ad46f950893f8ee3a2b381d2ea25d3d2bfc5585a60b239b3e1"
+      },
+      {
+        "url": "https://github.com/simstudioai/sim/blob/e5d924cfa697a32cdd27ab006b1923877afa5528/apps/docs/content/docs/workflows/blocks/human-in-the-loop.mdx",
+        "bytes": 6539,
+        "sha256": "ff904e734bacfa9a1c830006f645cbd1bac8a3ab151cdd0c31e533a24181d9e2"
+      },
+      {
+        "url": "https://github.com/simstudioai/sim/blob/e5d924cfa697a32cdd27ab006b1923877afa5528/apps/docs/content/docs/workflows/blocks/router.mdx",
+        "bytes": 3815,
+        "sha256": "419af432c801303d7142d22ec2ce12ea958d51ff8eb1ab65d83eb74a1380ef97"
+      },
+      {
+        "url": "https://github.com/simstudioai/sim/blob/e5d924cfa697a32cdd27ab006b1923877afa5528/apps/sim/lib/model-router/resolve.ts",
+        "bytes": 16924,
+        "sha256": "f50c5dfd4035f294d298e7282aba100b8e6679b7bb71bb79ab5359417ff5bcff"
+      },
+      {
+        "url": "https://github.com/simstudioai/sim/blob/e5d924cfa697a32cdd27ab006b1923877afa5528/apps/sim/providers/ollama/core.ts",
+        "bytes": 24746,
+        "sha256": "8c19e8b0a7ca639edf08f9b9f3c3bd10345e3d871a8050483438f05815bfb060"
+      },
+      {
+        "url": "https://github.com/simstudioai/sim/blob/e5d924cfa697a32cdd27ab006b1923877afa5528/README.md",
+        "bytes": 7630,
+        "sha256": "330614dac46c93c3bf22523b87b28d9579ed184c8e25c7e41f3b3aa05e65fcea"
+      },
+      {
+        "url": "https://github.com/twentyhq/twenty/blob/9eaf59b93b770d999bfb4e65e68791ef22ac349f/LICENSE",
+        "bytes": 39965,
+        "sha256": "caece25ff05e7058a8fd98c34313757ed48d5e9304e0aeb7875d4b11de77bc01"
+      },
+      {
+        "url": "https://github.com/twentyhq/twenty/blob/9eaf59b93b770d999bfb4e65e68791ef22ac349f/packages/twenty-docs/user-guide/workflows/overview.mdx",
+        "bytes": 4094,
+        "sha256": "07a0df9009cd5e601f74ebf881a82b7c2adebd1a851f106eada5c30137745ee8"
+      },
+      {
+        "url": "https://github.com/twentyhq/twenty/blob/9eaf59b93b770d999bfb4e65e68791ef22ac349f/packages/twenty-server/docs/WORKFLOW_CORE_EXECUTION.md",
+        "bytes": 6239,
+        "sha256": "312edc0c9f805d10accad5b190f5813a326cdf710c4a9c5a191be68d503ff9eb"
+      },
+      {
+        "url": "https://github.com/twentyhq/twenty/blob/9eaf59b93b770d999bfb4e65e68791ef22ac349f/README.md",
+        "bytes": 11902,
+        "sha256": "477b6c380292df252d1286fdea3bfde1e86ee9d61ecf239d7e4c767c15b72db3"
+      }
+    ]
+  }
+}

@@ -11,7 +11,8 @@ const source = async url => {
 };
 function copy(button) {
   const target=id(button.dataset.copy);
-  navigator.clipboard?.writeText(target.innerText).then(()=>{
+  if(!navigator.clipboard){button.textContent='请选中文字复制';return}
+  navigator.clipboard.writeText(target.innerText).then(()=>{
     const label=button.textContent;
     button.textContent='已复制';
     setTimeout(()=>{button.textContent=label},1800);

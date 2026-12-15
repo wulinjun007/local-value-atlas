@@ -4,9 +4,16 @@
 
 [打开已部署的网站](https://wulinjun007.github.io/local-value-atlas/)
 
+## 从哪里开始
+
+- [工作流实测](https://wulinjun007.github.io/local-value-atlas/workbench.html)可以逐步播放正常、超时、退回三种情况，并查看 20 个项目的版本、证据、界面出处和试跑任务。
+- [走访手册](https://wulinjun007.github.io/local-value-atlas/guide.html)包含重写后的需求、四种决策角色、七个取舍问题和可选的风险与思考检查表。
+- [本机工作台](lab/README.md)可查看示例日志、退回编辑和复现实验。GitHub Pages 不会调用模型。先看 [基线](lab/runs/baseline.json) 为什么把缺片区的 A05 错判为可以预约。
+- [检索与四项评分](research/flow-search.md) · [设计系统 50 个样本](research/design50.md) · [新版验证](qa/release.md)
+
 ## 使用
 
-纯静态 HTML / CSS / JavaScript，无依赖安装或构建步骤。
+公开站点使用静态 HTML、CSS 与 JavaScript。请通过 HTTP 预览，页面会读取同目录的研究数据。试验脚本与本机客户端独立运行。
 
 ```sh
 python3 -m http.server 8784 --bind 127.0.0.1
@@ -26,7 +33,7 @@ python3 -m http.server 8784 --bind 127.0.0.1
 
 ## 证据边界
 
-场景和排序是分析建议；没有本地商家访谈、付费试单或利润验证。工具仅作研究介绍，未安装、接入或证明增利。计算器默认值是假设示例，税费与未填成本另计，不是收入预测或法定会计净利润。
+场景和排序是分析建议；没有本地商家访谈、付费试单或利润验证。经营工具没有接入商户。三款工作流的受限实测仅使用合成记录，不能证明增利。计算器默认值是假设示例，税费与未填成本另计，不是收入预测或法定会计净利润。
 
 GitHub Star只是关注度，许可证按原始文件与使用方式另核。n8n为Sustainable Use License；Dify包含额外许可条件；部分项目含商业许可的企业功能。本站不复制第三方项目代码。
 
@@ -46,4 +53,4 @@ python3 scripts/sync-data.py --check
 
 更新research中的机会、项目或全球原件JSON后，运行 `python3 scripts/sync-data.py` 同步页面数据和可直接下载的research-index.json。运行网站本身无需此步骤或Python环境。
 
-其他内容、浏览器交互及部署验收见 `qa/验收记录.md`。界面与SVG插画原创，设计语言参考Apple公开官网，不使用Apple商标，亦无隶属关系。
+其他内容、浏览器交互及部署验收见 `qa/验收记录.md`。封面为 AI 生成的场景配图，界面与 SVG 插画原创，设计语言参考Apple公开官网，不使用Apple商标，亦无隶属关系。

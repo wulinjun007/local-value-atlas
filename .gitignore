@@ -4,3 +4,8 @@ qa/downloads/
 research/originals/
 research/readme-licence-snapshots.json
 *.log
+
+.venv/
+__pycache__/
+lab/runs-local/
+/runs/

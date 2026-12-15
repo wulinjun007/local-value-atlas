@@ -18,7 +18,6 @@
   el('capacity').addEventListener('input', showCapacity);
   el('carry-volume').addEventListener('click', () => {
     document.querySelector('[data-calc-mode="service"]').click();
-    el('reset-calc').click();
     el('orders').value = el('capacity').value;
     el('orders').dispatchEvent(new Event('input'));
   });

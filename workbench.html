@@ -50,10 +50,10 @@
 <p>分类由本机 Ollama 的 qwen2.5-coder:7b 完成。每个框架实跑时都先把 A05 误判成 ready。脚本检查服务片区后改成 missing，再把 A01、A05 交给 Codex CLI 的 gpt-6.2-sol 起草。按任务固定分配，未启用动态选模。</p>
 <p>LangGraph 使用 StateGraph、InMemorySaver、interrupt 与 Command 在同一进程恢复。Agno 与 Pydantic AI 用各自 Agent 分类，外层 Python 脚本负责文件恢复和远端交接。没有测试它们各自原生多智能体团队、跨进程恰好执行一次，或模型已收到请求而回包丢失的情况。</p>
 <p>预试时 qwen3:4b 遇到过超时，另一次没得到可解析对象。远程初选型号也被当前客户端拒绝。<a href="./lab/runs/qwen3-parse-failure.json">查看解析失败</a>。实际店铺需要自己的服务区域表和未用于调整的独立样本。只有人工能批准时段和报价。</p></details>
-<div class="between"><a href="https://github.com/wulinjun007/local-value-atlas/tree/main/lab">在 Mac 本机运行工作台 ↗</a><a href="./lab/trial.py" download>下载试验脚本</a></div>
+<div class="between"><a href="https://github.com/wulinjun007/local-value-atlas/tree/main/lab">查看本机工作台的运行说明 ↗</a><a href="./lab/trial.py" download>下载试验脚本</a></div>
 </section>
 <section class="tint" id="rank"><div class="wrap">
-<h2>哪套工作流值得借用？</h2>
+<h2>哪一步值得交给工具？</h2>
 <p class="dek">先看任务停下后，谁拿得到上一步的结果。点项目名查看机制图、界面出处和试跑指令。窄屏可左右滑动查看分项。</p>
 <div class="between"><label class="lookup">筛选项目 <input id="find" type="search" placeholder="名称或能力，如审批"></label><a href="https://github.com/wulinjun007/local-value-atlas/blob/main/research/flow-search.md">检索与评分说明 ↗</a></div>
 <div id="rankings"></div>
