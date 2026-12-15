@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>走访手册 · 实益</title>
+<link rel="icon" href="./favicon.svg">
+<link rel="stylesheet" href="./styles.css">
+<link rel="stylesheet" href="./atlas.css">
+<link rel="stylesheet" href="./study.css">
+<script src="./study.js" defer></script>
+</head>
+<body>
+<a href="#main" class="skip">跳到正文</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="主导航">
+      <a class="brand" href="./index.html#" aria-label="实益首页"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M5 19V10l9-5 9 5v9l-9 5z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m5 10 9 5 9-5M14 15v9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m10 8 9 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>实益</span></a>
+      <div class="desktop-links"><a href="./index.html#opportunities">找生意</a><a href="./workbench.html">工作流实测</a><a href="./guide.html">走访手册</a><a href="./index.html#projects">经营工具</a><a href="./index.html#global">全球参照</a><a href="./index.html#calculator">收益测算</a></div>
+      <a class="nav-cta" href="./index.html#plan">做试单计划</a>
+      <button class="menu-button" id="menu-toggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span></button>
+    </nav>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="手机导航" hidden><a href="./index.html#opportunities">找生意</a><a href="./workbench.html">工作流实测</a><a href="./guide.html">走访手册</a><a href="./index.html#projects">经营工具</a><a href="./index.html#global">全球参照</a><a href="./index.html#calculator">收益测算</a><a href="./index.html#plan">做试单计划</a></nav>
+  </header>
+
+<main id="main" class="guide">
+
+<div class="wrap inner-intro">
+<h1>先去问一笔没接成的单。</h1>
+<p>如果当时回得再快一点，哪位师傅有空去？要是排班表上一个空档也没有，先改排班。</p>
+<nav class="sections" aria-label="本页导航"><a href="#brief">走访准备</a><a href="#roles">决策分工</a><a href="#questions">投入取舍</a><a href="#review">检查风险</a></nav>
+</div>
+<section id="brief" class="wrap brief">
+<div id="expert"></div><figure><img src="./hero.svg" alt="门店、工厂和个人工作室示意" width="1200" height="440"><figcaption>门店查空档，小厂查交期，个人查自己能够交付的时间。</figcaption></figure>
+<section class="brief-text"><h2>重新写给执行者的需求</h2><p id="rewrite"></p><button class="text-link" data-copy="rewrite">复制需求</button></section>
+</section>
+<section class="tint" id="roles"><div class="wrap">
+<h2>同一笔生意，四种判断。</h2><p class="dek">从接单、评测到定标准、选投入。年包数字仅用作角色比喻，没有薪资统计或收入预测含义。</p>
+<div id="viewpoints" class="switches" role="group" aria-label="决策角色"></div><div id="decision" aria-live="polite"></div>
+</div></section>
+<section class="wrap block" id="questions"><h2>上工具之前，先过七问。</h2><div id="questions-list"></div><h3>明天的第一件事</h3><p class="dek" id="action"></p><a href="./index.html#plan" class="button primary">做一份试单计划</a></section>
+<section class="tint" id="review"><div class="wrap"><h2>哪一种迹象该让你停下来？</h2><p class="dek">选中已经发生的情况，留下下一步动作。只在本页暂存，刷新即清空。检查建议不能代替店铺证据。</p>
+<div class="switches" role="group" aria-label="核对内容"><button data-list="risks" aria-pressed="true">20 项风险</button><button data-list="models" aria-pressed="false">20 个思考方法</button></div>
+<div class="between"><p id="counts" role="status"></p><button class="text-link" id="export-review">下载已选动作</button></div>
+<div id="checks"></div>
+</div></section>
+<section id="methods" class="wrap block"><h2>评测方法从哪里来？</h2><div id="cites"></div><a href="./index.html#global" class="text-link">查看另外十份全球资料 ›</a></section>
+</main>
+<footer><div class="wrap footer-top"><a href="./index.html" class="brand">实益</a><a href="./guide.html">走访手册</a><a href="./workbench.html">工作流实测</a><a href="https://github.com/wulinjun007/local-value-atlas">GitHub 源码 ↗</a></div>
+<div class="wrap footer-bottom"><p>2026 年 12 月 13 日 · 案例使用合成记录，未与真实顾客联系。本站不接收订单，不调用模型。</p></div></footer>
+</body></html>

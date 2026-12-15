@@ -1,0 +1,19 @@
+{
+  "framework": "baseline",
+  "sampleSha256": "a54f4c5810d47329a098dfaff0d94425c795bd32bee5c75e446160b66e3f6fcb",
+  "local": "qwen3:4b",
+  "versions": {
+    "langgraph": "1.3.3",
+    "agno": "3.3.3",
+    "pydantic-ai-slim": "2.81.0",
+    "openai": "3.68.0"
+  },
+  "events": [
+    {
+      "event": "stopped",
+      "elapsed": 13.241,
+      "error": "ValueError"
+    }
+  ],
+  "outboundMessages": 0
+}

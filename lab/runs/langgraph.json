@@ -1,0 +1,83 @@
+{
+  "framework": "langgraph",
+  "sampleSha256": "a54f4c5810d47329a098dfaff0d94425c795bd32bee5c75e446160b66e3f6fcb",
+  "local": "qwen2.5-coder:7b",
+  "versions": {
+    "langgraph": "1.3.3",
+    "agno": "3.3.3",
+    "pydantic-ai-slim": "2.81.0",
+    "openai": "3.68.0"
+  },
+  "events": [
+    {
+      "event": "classify",
+      "elapsed": 22.997,
+      "labels": {
+        "A01": "ready",
+        "A02": "duplicate",
+        "A03": "declined",
+        "A04": "done",
+        "A05": "ready",
+        "A06": "booked"
+      },
+      "correct": 5
+    },
+    {
+      "event": "area-rule",
+      "elapsed": 22.999,
+      "labels": {
+        "A01": "ready",
+        "A02": "duplicate",
+        "A03": "declined",
+        "A04": "done",
+        "A05": "missing",
+        "A06": "booked"
+      },
+      "changed": [
+        "A05"
+      ]
+    },
+    {
+      "event": "timeout-injected",
+      "elapsed": 23.009,
+      "stage": "before-dispatch"
+    },
+    {
+      "event": "draft",
+      "elapsed": 37.189,
+      "model": "gpt-6.2-sol",
+      "tokensReportedByCLI": 19251,
+      "drafts": {
+        "A01": "您好，东区周六下午的挂式空调清洗需核实师傅档期。",
+        "A05": "您好，请问您在哪个片区，以便核实能否上门清洗沙发？"
+      }
+    },
+    {
+      "event": "scripted-return",
+      "elapsed": 37.199,
+      "changed": [
+        "A05"
+      ],
+      "drafts": {
+        "A01": "您好，东区周六下午的挂式空调清洗需核实师傅档期。",
+        "A05": "您好，方便告知所在片区吗？先不用发详细地址。"
+      }
+    },
+    {
+      "event": "await-human",
+      "elapsed": 37.2,
+      "ids": [
+        "A01",
+        "A05"
+      ],
+      "revision": 2
+    },
+    {
+      "event": "checks-passed",
+      "elapsed": 37.2,
+      "triageCalls": 1,
+      "draftCalls": 1
+    }
+  ],
+  "outboundMessages": 0
+}

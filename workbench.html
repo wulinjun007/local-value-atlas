@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>工作流实测 · 实益</title>
+<link rel="icon" href="./favicon.svg">
+<link rel="stylesheet" href="./styles.css">
+<link rel="stylesheet" href="./atlas.css">
+<link rel="stylesheet" href="./study.css">
+<script src="./study.js" defer></script>
+</head>
+<body>
+<a href="#main" class="skip">跳到正文</a>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="主导航">
+      <a class="brand" href="./index.html#" aria-label="实益首页"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M5 19V10l9-5 9 5v9l-9 5z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m5 10 9 5 9-5M14 15v9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m10 8 9 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>实益</span></a>
+      <div class="desktop-links"><a href="./index.html#opportunities">找生意</a><a href="./workbench.html">工作流实测</a><a href="./guide.html">走访手册</a><a href="./index.html#projects">经营工具</a><a href="./index.html#global">全球参照</a><a href="./index.html#calculator">收益测算</a></div>
+      <a class="nav-cta" href="./index.html#plan">做试单计划</a>
+      <button class="menu-button" id="menu-toggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span></button>
+    </nav>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="手机导航" hidden><a href="./index.html#opportunities">找生意</a><a href="./workbench.html">工作流实测</a><a href="./guide.html">走访手册</a><a href="./index.html#projects">经营工具</a><a href="./index.html#global">全球参照</a><a href="./index.html#calculator">收益测算</a><a href="./index.html#plan">做试单计划</a></nav>
+  </header>
+
+<main id="main" class="workbench">
+
+<div class="wrap inner-intro">
+<h1>六条咨询，哪两条该回？</h1>
+<p>一条要查师傅的档期，一条还得问清服务区域。我们把这六条模拟咨询交给同一个本地模型，它漏掉了第二个问题。</p>
+<nav class="sections" aria-label="本页导航"><a href="#demo">逐步演练</a><a href="#results">试跑记录</a><a href="#rank">工作流排名</a><a href="#video">操作视频</a></nav>
+</div>
+<section class="wrap" id="demo" aria-label="分支演示">
+<div class="stage">
+<div class="switches" role="group" aria-label="选择演示路径">
+<button data-route="normal" aria-pressed="true">正常处理</button><button data-route="timeout" aria-pressed="false">模型超时</button><button data-route="return" aria-pressed="false">人工退回</button></div>
+<div class="console">
+<div class="inbox"><h2>上门清洗<small>6 条合成记录</small></h2><ol id="records"></ol></div>
+<div class="playback"><ol class="track-steps" aria-label="处理进度"></ol><section aria-live="polite" id="frame"></section>
+<div class="transport"><button class="button secondary" id="back">上一步</button><button class="button primary" id="next">下一步</button><button class="text-link" id="play">连续播放</button></div></div>
+</div></div>
+<div class="between"><p class="note">浏览器演练 · 手动切换分支，不产生外部请求。每一步都保留原编号。</p><a href="./lab/sample.json" download>下载样本 JSON</a></div>
+</section>
+<section id="results" class="wrap block">
+<h2>看清哪里出过错。</h2>
+<p class="dek">本机先分类，只交出两条合成咨询给远程起草。检查片区的规则是看到基线错误后加的，只证明这批样本可以修正。</p>
+<div class="table-scroll"><table class="study-table"><thead><tr><th>路径与实装版本</th><th>模型原判</th><th>规则后</th><th>用时</th><th>保留了什么</th></tr></thead>
+<tbody id="trials"></tbody></table></div>
+<p class="note">点击名称读原始日志。基线仅分类。后三行计入导入、排队、远程和脚本时间，各一次，不能据此排速度名次。无真人改稿计时。退回时由脚本改写 A05，全部停在待审，外发给顾客 0 条。</p>
+<details class="reading"><summary>哪部分由框架完成，哪里还需要人？</summary>
+<p>分类由本机 Ollama 的 qwen2.5-coder:7b 完成。每个框架实跑时都先把 A05 误判成 ready。脚本检查服务片区后改成 missing，再把 A01、A05 交给 Codex CLI 的 gpt-6.2-sol 起草。按任务固定分配，未启用动态选模。</p>
+<p>LangGraph 使用 StateGraph、InMemorySaver、interrupt 与 Command 在同一进程恢复。Agno 与 Pydantic AI 用各自 Agent 分类，外层 Python 脚本负责文件恢复和远端交接。没有测试它们各自原生多智能体团队、跨进程恰好执行一次，或模型已收到请求而回包丢失的情况。</p>
+<p>预试时 qwen3:4b 遇到过超时，另一次没得到可解析对象。远程初选型号也被当前客户端拒绝。<a href="./lab/runs/qwen3-parse-failure.json">查看解析失败</a>。实际店铺需要自己的服务区域表和未用于调整的独立样本。只有人工能批准时段和报价。</p></details>
+<div class="between"><a href="https://github.com/wulinjun007/local-value-atlas/tree/main/lab">在 Mac 本机运行工作台 ↗</a><a href="./lab/trial.py" download>下载试验脚本</a></div>
+</section>
+<section class="tint" id="rank"><div class="wrap">
+<h2>哪套工作流值得借用？</h2>
+<p class="dek">先看任务停下后，谁拿得到上一步的结果。点一个项目，查看模型位置、交接办法、恢复条件和试跑指令。</p>
+<div class="between"><label class="lookup">筛选项目 <input id="find" type="search" placeholder="名称或能力，如审批"></label><a href="https://github.com/wulinjun007/local-value-atlas/blob/main/research/flow-search.md">检索与评分说明 ↗</a></div>
+<div id="rankings"></div>
+<p class="note">按业务适配 40、本地与远程协同 30、追踪恢复 20、维护许可 10 计分。分数是针对本题的判断，Star 只用于打破同分。仓库核验版本和试装包版本分别记录。</p>
+</div></section>
+<section class="wrap block film" id="video"><h2>看一遍退回过程。</h2>
+<p class="dek">无声操作录屏。留意 A05 的草稿如何更新，以及 A01 为什么不用重做。</p>
+<video controls preload="none" playsinline poster="./media/poster.webp" width="1280" height="760" src="./media/review.mp4" aria-label="人工退回与修订的无声页面演示"></video>
+<details class="reading"><summary>读视频步骤</summary><p>选择人工退回。六条咨询先去重并排除拒绝、完工和已约项。A01 核档期，A05 问片区。先保存两条草稿，再退回 A05，提醒不用提供详细地址。最后保留 A01 原稿和 A05 修订稿，等待人工核准。</p></details>
+<a href="./index.html#calculator" class="text-link">回到首页算成本 ›</a>
+</section>
+<dialog id="project" aria-labelledby="project-name"><button class="dialog-close" aria-label="关闭详情">×</button><div class="dialog-inner" id="project-body"></div></dialog>
+
+</main>
+<footer><div class="wrap footer-top"><a href="./index.html" class="brand">实益</a><a href="./guide.html">走访手册</a><a href="./workbench.html">工作流实测</a><a href="https://github.com/wulinjun007/local-value-atlas">GitHub 源码 ↗</a></div>
+<div class="wrap footer-bottom"><p>2026 年 12 月 13 日 · 案例使用合成记录，未与真实顾客联系。本站不接收订单，不调用模型。</p></div></footer>
+</body></html>
